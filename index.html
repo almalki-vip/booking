@@ -1,0 +1,2991 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المالكي للتوصيل الراقي | الحجز المسبق ومعرض الأسطول</title>
+
+  <!-- Arabic Premium Typography: Cairo & Tajawal -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    if (typeof tailwind !== 'undefined') {
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              cairo: ['Cairo', 'Tajawal', 'sans-serif'],
+            },
+            colors: {
+              emeraldBase: '#020E0B',
+              emeraldCard: '#0A2B22',
+              emeraldBox: '#103C30',
+              emeraldInput: '#03140F',
+              emeraldLine: '#235E4E',
+              goldSatin: '#F0CF78',
+              goldDeep: '#B89132',
+              mintSoft: '#C6DFD5',
+              ivorySoft: '#F8FCFA',
+            }
+          }
+        }
+      };
+    }
+  </script>
+
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Cairo', 'Tajawal', system-ui, sans-serif;
+      /* Deep Royal Emerald Multi-Layered Executive Canvas (Sharp Layer Contrast) */
+      background:
+        radial-gradient(1100px 460px at 50% -140px, rgba(16, 112, 84, 0.24) 0%, rgba(16, 112, 84, 0) 70%),
+        radial-gradient(700px 500px at 100% 35%, rgba(201, 162, 63, 0.06) 0%, rgba(201, 162, 63, 0) 65%),
+        #020e0b;
+      color: #f8fcfa;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Royal Emerald Architectural Header */
+    .royal-header {
+      background:
+        radial-gradient(circle at 85% 0%, rgba(240, 207, 120, 0.14) 0%, rgba(240, 207, 120, 0) 48%),
+        linear-gradient(180deg, rgba(5, 31, 24, 0.97) 0%, rgba(3, 19, 15, 0.97) 100%);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.50);
+    }
+
+    /* Layer 1: Elevated Pine-Emerald Cards (Clear Separation From Deep Canvas) */
+    .surface-card {
+      background: linear-gradient(180deg, #0b2f25 0%, #07221b 100%);
+      border: 1px solid rgba(198, 223, 213, 0.22);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.44), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    }
+
+    /* Booking Section Cards — High Contrast Layered Separation */
+    .form-section-card {
+      background: linear-gradient(180deg, #0a2d23 0%, #07211a 100%);
+      border: 1.5px solid rgba(240, 207, 120, 0.28);
+      border-radius: 24px;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.46), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      overflow: hidden;
+      transition: border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    .form-section-card:focus-within {
+      border-color: rgba(240, 207, 120, 0.62);
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.54), 0 0 0 1px rgba(240, 207, 120, 0.22);
+    }
+
+    /* Darker High-Contrast Banner Strip So Main Neon Section Titles Pop Clearly */
+    .section-banner {
+      background: linear-gradient(90deg, #0d3a2e 0%, #051c16 100%);
+      border-bottom: 1.5px solid rgba(56, 242, 216, 0.42);
+      box-shadow: inset 0 -1px 14px rgba(56, 242, 216, 0.12);
+    }
+
+    /* Luminous Neon Reserved EXCLUSIVELY for the 5 Main Section Titles & Numbers */
+    .neon-num-badge {
+      background: rgba(56, 242, 216, 0.14);
+      border: 1.5px solid #38f2d8;
+      color: #a6fff4;
+      box-shadow: 0 0 14px rgba(56, 242, 216, 0.50), inset 0 0 10px rgba(56, 242, 216, 0.24);
+      text-shadow: 0 0 8px rgba(56, 242, 216, 0.90);
+    }
+    .neon-section-title {
+      color: #88fff1;
+      text-shadow: 0 0 9px rgba(56, 242, 216, 0.75), 0 0 20px rgba(56, 242, 216, 0.34);
+      letter-spacing: 0.01em;
+    }
+
+    /* Clean, High-Contrast Sub-Question Titles (NO Neon — Crisp Legibility) */
+    .neon-q-title {
+      color: #f8fcfa;
+      text-shadow: none;
+    }
+
+    /* Clean Non-Neon Step Bar Number Dots */
+    .neon-step-dot {
+      background: rgba(240, 207, 120, 0.16);
+      border: 1px solid rgba(240, 207, 120, 0.45);
+      color: #f5dda0;
+      box-shadow: none;
+      text-shadow: none;
+    }
+
+    /* Layer 2: Distinct Elevated Question Field Containers (High Contrast Separation) */
+    .field-box {
+      background: #103c30;
+      border: 1px solid rgba(198, 223, 213, 0.24);
+      border-radius: 18px;
+      padding: 16px 18px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+      transition: border-color 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+    }
+    .field-box:focus-within {
+      background: #134638;
+      border-color: rgba(240, 207, 120, 0.56);
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+    }
+
+    .gold-text {
+      background: linear-gradient(135deg, #faecc1 0%, #e2c068 55%, #c19633 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Refined Satin Gold Action Button */
+    .btn-gold {
+      background: linear-gradient(135deg, #f3dc98 0%, #cca23e 100%);
+      color: #031913;
+      font-weight: 900;
+      transition: all 0.18s ease;
+      box-shadow: 0 8px 22px rgba(204, 162, 62, 0.28);
+      cursor: pointer;
+    }
+    .btn-gold:hover { filter: brightness(1.07); transform: translateY(-1px); }
+    .btn-gold:active { transform: translateY(0); }
+
+    .btn-emerald {
+      background: linear-gradient(135deg, #125c47 0%, #0b4132 100%);
+      color: #faecc1;
+      font-weight: 800;
+      border: 1px solid rgba(226, 192, 104, 0.42);
+      transition: all 0.18s ease;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.30);
+      cursor: pointer;
+    }
+    .btn-emerald:hover { filter: brightness(1.12); transform: translateY(-1px); }
+
+    .btn-wa {
+      background: linear-gradient(135deg, #1fc15e 0%, #118a43 100%);
+      color: #ffffff;
+      font-weight: 900;
+      transition: all 0.18s ease;
+      box-shadow: 0 8px 24px rgba(17, 138, 67, 0.34);
+      cursor: pointer;
+    }
+    .btn-wa:hover { filter: brightness(1.08); transform: translateY(-1px); }
+
+    /* Sleek Emerald & Gold 3-Tab Switcher */
+    .nav-track {
+      background: #031611;
+      border: 1px solid rgba(226, 192, 104, 0.22);
+      border-radius: 18px;
+      padding: 4px;
+    }
+    .main-nav-tab {
+      background: transparent;
+      border: 1px solid transparent;
+      color: #a5c7ba;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+    .main-nav-tab:hover {
+      color: #f3f7f5;
+      background: rgba(255, 255, 255, 0.05);
+    }
+    .main-nav-tab.active {
+      background: linear-gradient(135deg, #115844 0%, #0a3c2e 100%);
+      color: #faecc1;
+      border-color: rgba(226, 192, 104, 0.55);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.32);
+    }
+
+    /* High-Contrast Selectable Cards in Layered Emerald */
+    .select-card {
+      background: #051b15;
+      border: 1.5px solid rgba(198, 223, 213, 0.26);
+      color: #f8fcfa;
+      transition: all 0.18s ease;
+      cursor: pointer;
+    }
+    .select-card:hover {
+      border-color: rgba(240, 207, 120, 0.62);
+      background: #0b3328;
+      transform: translateY(-1px);
+    }
+    .select-card.active {
+      background: linear-gradient(135deg, #135844 0%, #0b3c2e 100%);
+      border-color: #f0cf78;
+      box-shadow: 0 0 0 2px rgba(240, 207, 120, 0.22), 0 10px 24px rgba(0, 0, 0, 0.36);
+    }
+
+    /* Executive Add-on Chips */
+    .addon-chip {
+      background: #041913;
+      border: 1px solid rgba(198, 223, 213, 0.28);
+      color: #e2f1eb;
+      transition: all 0.16s ease;
+      cursor: pointer;
+    }
+    .addon-chip:hover { border-color: rgba(240, 207, 120, 0.60); color: #ffffff; background: #0c352a; }
+    .addon-chip.active {
+      background: linear-gradient(135deg, #14634c 0%, #0b4132 100%);
+      border-color: #f0cf78;
+      color: #fef3c7;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.30);
+    }
+
+    /* Layer 3: Deep Velvet-Emerald Inputs (Crisp Borders & Maximum Readability) */
+    .luxury-input {
+      background: #03140f;
+      border: 1.5px solid rgba(198, 223, 213, 0.34);
+      color: #ffffff;
+      border-radius: 13px;
+      padding: 12px 14px;
+      width: 100%;
+      font-size: 14.5px;
+      font-weight: 700;
+      outline: none;
+      color-scheme: dark;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+    .luxury-input:focus {
+      background: #020f0b;
+      border-color: #f0cf78;
+      box-shadow: 0 0 0 3px rgba(240, 207, 120, 0.20);
+    }
+    .luxury-input.input-error {
+      border-color: #f87171 !important;
+      background: rgba(127, 29, 29, 0.28) !important;
+      box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.24) !important;
+    }
+    .luxury-input::placeholder { color: rgba(198, 223, 213, 0.62); font-weight: 500; font-size: 13.5px; }
+    select.luxury-input option { background: #062119; color: #f8fcfa; }
+
+    /* Tactile Emerald-Gold Stepper Buttons */
+    .stepper-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: #104235;
+      border: 1px solid rgba(226, 192, 104, 0.36);
+      color: #faecc1;
+      font-size: 20px;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.14s ease;
+    }
+    .stepper-btn:hover { background: #e2c068; border-color: #f3dc98; color: #031913; }
+    .stepper-btn:active { transform: scale(0.92); }
+
+    /* Quiet Luxury Required / Optional Badges — Crisp Legible Contrast */
+    .badge-req {
+      background: rgba(240, 207, 120, 0.18);
+      color: #fce9a8;
+      border: 1px solid rgba(240, 207, 120, 0.50);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .badge-opt {
+      background: rgba(198, 223, 213, 0.14);
+      color: #d6ebe2;
+      border: 1px solid rgba(198, 223, 213, 0.30);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Stepper Mini-Bar Indicators */
+    .step-chip {
+      background: #041812;
+      border: 1px solid rgba(198, 223, 213, 0.24);
+      color: #d6ebe2;
+      transition: all 0.2s ease;
+    }
+    .step-chip:hover { border-color: rgba(240, 207, 120, 0.55); color: #ffffff; }
+    .step-chip.done {
+      background: rgba(18, 108, 82, 0.40);
+      border-color: rgba(240, 207, 120, 0.55);
+      color: #ffffff;
+    }
+
+    /* Royal Emerald Luxury Photo Showroom Stage */
+    .photo-stage-wrap { perspective: 1200px; }
+    .photo-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      min-height: 270px;
+      max-height: 510px;
+      border-radius: 22px;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 36%, #0f4f3e 0%, #05221a 66%, #02100c 100%);
+      border: 1.5px solid rgba(226, 192, 104, 0.42);
+      box-shadow: 0 24px 52px rgba(0, 0, 0, 0.46);
+      transform-style: preserve-3d;
+      transition: transform 0.22s ease-out;
+      user-select: none;
+      touch-action: pan-y;
+    }
+    .photo-stage img#mainPhotoImg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: opacity 0.32s ease, transform 0.52s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: zoom-in;
+    }
+    .photo-stage:hover img#mainPhotoImg { transform: scale(1.03); }
+    .photo-stage-sheen {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at var(--mx, 50%) var(--my, 30%), rgba(243, 220, 152, 0.14) 0%, rgba(255, 255, 255, 0) 56%);
+    }
+    .photo-stage-vignette {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(180deg, rgba(3, 21, 16, 0.56) 0%, rgba(3, 21, 16, 0) 28%, rgba(3, 21, 16, 0) 64%, rgba(3, 21, 16, 0.86) 100%);
+    }
+    .photo-loader {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: linear-gradient(110deg, #05221a 25%, #0c4536 50%, #05221a 75%);
+      background-size: 200% 100%;
+      animation: shimmerLoad 1.3s infinite linear;
+      z-index: 5;
+      transition: opacity 0.25s ease;
+    }
+    .photo-loader.hidden-loader { opacity: 0; pointer-events: none; }
+    @keyframes shimmerLoad {
+      0% { background-position: 200% 0; }
+      100% { background-position: -200% 0; }
+    }
+
+    .stage-arrow-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 10;
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      background: rgba(4, 28, 22, 0.84);
+      border: 1px solid rgba(226, 192, 104, 0.52);
+      color: #faecc1;
+      font-size: 23px;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      backdrop-filter: blur(8px);
+      transition: all 0.16s ease;
+    }
+    .stage-arrow-btn:hover { background: #e2c068; color: #031510; border-color: #f3dc98; }
+
+    .thumb-card {
+      position: relative;
+      border-radius: 13px;
+      overflow: hidden;
+      border: 2px solid rgba(165, 199, 186, 0.20);
+      background: #041913;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      aspect-ratio: 16 / 10;
+    }
+    .thumb-card:hover { border-color: rgba(226, 192, 104, 0.65); transform: translateY(-1px); }
+    .thumb-card.active {
+      border-color: #e2c068;
+      box-shadow: 0 0 0 2px rgba(226, 192, 104, 0.28);
+    }
+    .thumb-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .cam-pill {
+      background: #08251d;
+      border: 1px solid rgba(165, 199, 186, 0.20);
+      color: #cfe4dc;
+      transition: all 0.16s ease;
+      cursor: pointer;
+    }
+    .cam-pill:hover { border-color: rgba(226, 192, 104, 0.55); color: #faecc1; background: #0d362b; }
+    .cam-pill.active {
+      background: linear-gradient(135deg, #f3dc98 0%, #cca23e 100%);
+      color: #031510;
+      border-color: #faecc1;
+      font-weight: 900;
+      box-shadow: 0 4px 14px rgba(204, 162, 62, 0.26);
+    }
+
+    /* Tab Switching */
+    .tab-view { display: none; animation: fadeIn 0.22s ease; }
+    .tab-view.active { display: block; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Toast Notification */
+    #toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(18px);
+      background: #082a20;
+      border: 1px solid #e2c068;
+      color: #faecc1;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 13px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.24s ease;
+      z-index: 9999;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.52);
+      max-width: 92vw;
+      text-align: center;
+    }
+    #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================================ -->
+  <!-- STICKY ROYAL EMERALD HEADER & 3 CLEAN SEGMENTED TABS         -->
+  <!-- ============================================================ -->
+  <header class="sticky top-0 z-40 royal-header border-b border-goldSatin/25">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-2xl flex items-center justify-center font-black text-2xl shadow-lg border border-goldSatin/50"
+             style="background: linear-gradient(135deg,#f3dc98,#c49a38); color:#031913;">م</div>
+        <div>
+          <div class="text-base sm:text-lg font-black gold-text leading-tight tracking-tight">المالكي للتوصيل الراقي</div>
+          <div class="text-[11px] sm:text-xs text-mintSoft font-semibold flex items-center gap-1.5 mt-0.5">
+            <span class="text-goldSatin font-bold">✦ خصم 10% للحجز المسبق</span>
+            <span class="opacity-40">•</span>
+            <span>خدمة متواصلة 24/7</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button id="openHelpBtn" type="button"
+                class="px-3.5 py-2 rounded-xl bg-emeraldBox border border-goldSatin/30 text-goldSatin text-xs font-extrabold hover:bg-[#134739] transition cursor-pointer">
+          ❓ كيف أحجز؟
+        </button>
+        <a href="https://wa.me/966559009692" target="_blank" rel="noopener"
+           class="btn-wa rounded-xl px-4 py-2 text-xs hidden sm:inline-flex items-center gap-1.5 no-underline">
+          <span>💬 واتساب مباشر</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Sleek Segmented 3-Tab Switcher -->
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 pb-3.5">
+      <div class="nav-track grid grid-cols-3 gap-1.5">
+        <button type="button" class="main-nav-tab active rounded-2xl py-2.5 px-2 sm:px-4 text-xs sm:text-sm font-extrabold flex items-center justify-center gap-1.5"
+                data-tab="booking">
+          <span>📝</span>
+          <span>تعبئة بيانات الحجز</span>
+        </button>
+        <button type="button" class="main-nav-tab rounded-2xl py-2.5 px-2 sm:px-4 text-xs sm:text-sm font-extrabold flex items-center justify-center gap-1.5"
+                data-tab="fleet">
+          <span>🚘</span>
+          <span>استعراض الأسطول</span>
+        </button>
+        <button type="button" class="main-nav-tab rounded-2xl py-2.5 px-2 sm:px-4 text-xs sm:text-sm font-extrabold flex items-center justify-center gap-1.5"
+                data-tab="services">
+          <span>✨</span>
+          <span>خدماتنا</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================ -->
+  <!-- MAIN BREATHABLE CONTENT CONTAINER                            -->
+  <!-- ============================================================ -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-7 pb-16">
+
+    <!-- Subtle Dismissible Onboarding Guide Banner -->
+    <div id="quickGuideBar" class="surface-card rounded-2xl px-5 py-3.5 mb-6 flex flex-wrap items-center justify-between gap-3 border-r-4 border-r-goldSatin">
+      <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-semibold text-ivorySoft/90">
+        <span class="px-2.5 py-0.5 rounded-lg bg-goldSatin/15 border border-goldSatin/35 text-goldSatin font-extrabold text-xs">دليل سريع</span>
+        <span>① تصفّح السيارات في <button type="button" class="underline text-goldSatin font-black cursor-pointer" data-jump="fleet">استعراض الأسطول</button></span>
+        <span class="text-mintSoft/50">←</span>
+        <span>② أكمل الخانات أدناه</span>
+        <span class="text-mintSoft/50">←</span>
+        <span>③ أرسل ملف الحجز جاهزاً في واتساب</span>
+      </div>
+      <button id="dismissGuideBtn" type="button" class="text-xs font-bold text-mintSoft/70 hover:text-white cursor-pointer px-2 py-1">✕ إخفاء</button>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- TAB 1: ROYAL EMERALD EXECUTIVE BOOKING FORM (DEFAULT)        -->
+    <!-- ============================================================ -->
+    <section id="view-booking" class="tab-view active">
+
+      <!-- Live Progress, Trust Highlights & Visual 4-Step Map -->
+      <div class="surface-card rounded-3xl p-5 sm:p-6 mb-7">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="px-2.5 py-0.5 rounded-full bg-goldSatin/15 border border-goldSatin/35 text-goldSatin text-[11px] font-extrabold">✦ حجز مسبق ومضمون</span>
+              <span class="text-[11px] font-bold text-mintSoft">أسطول حديث • سائقون محترفون • استقبال مطارات</span>
+            </div>
+            <h1 class="text-lg sm:text-xl font-black text-ivorySoft m-0">نموذج الحجز المسبق</h1>
+            <p class="text-xs sm:text-sm text-mintSoft font-semibold m-0 mt-1">خمس خطوات واضحة ومرتبة — كل خانة موضّحة بعنوان مباشر دون أي تعقيد</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <span id="completionBadge" class="px-3.5 py-1.5 rounded-full bg-emeraldBox border border-goldSatin/35 text-xs font-extrabold text-goldSatin tabular-nums">اكتمال البيانات: 25%</span>
+            <button id="resetFormBtn" type="button"
+                    class="px-3.5 py-1.5 rounded-full bg-emeraldInput border border-emeraldLine hover:border-goldSatin/50 text-xs font-bold text-mintSoft hover:text-white cursor-pointer transition">
+              ↺ مسح وإعادة
+            </button>
+          </div>
+        </div>
+
+        <!-- Subtle Royal Emerald-to-Gold Progress Bar -->
+        <div class="w-full h-2.5 rounded-full bg-emeraldInput border border-emeraldLine/60 overflow-hidden mb-4">
+          <div id="completionBar" class="h-full rounded-full transition-all duration-300"
+               style="width: 25%; background: linear-gradient(90deg, #10b981, #e2c068);"></div>
+        </div>
+
+        <!-- 5 Clear Section Anchors -->
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 text-xs font-bold">
+          <a href="#sec-route" id="stepInd1" class="step-chip rounded-xl px-3 py-2 flex items-center gap-2 no-underline">
+            <span class="w-5 h-5 rounded-full neon-step-dot text-[11px] font-black flex items-center justify-center shrink-0">1</span>
+            <span>المسار والموعد</span>
+          </a>
+          <a href="#sec-capacity" id="stepInd2" class="step-chip rounded-xl px-3 py-2 flex items-center gap-2 no-underline">
+            <span class="w-5 h-5 rounded-full neon-step-dot text-[11px] font-black flex items-center justify-center shrink-0">2</span>
+            <span>الأفراد والشنط</span>
+          </a>
+          <a href="#sec-contact" id="stepInd3" class="step-chip rounded-xl px-3 py-2 flex items-center gap-2 no-underline">
+            <span class="w-5 h-5 rounded-full neon-step-dot text-[11px] font-black flex items-center justify-center shrink-0">3</span>
+            <span>المسافرون والتواصل</span>
+          </a>
+          <a href="#sec-optional" id="stepInd4" class="step-chip rounded-xl px-3 py-2 flex items-center gap-2 no-underline">
+            <span class="w-5 h-5 rounded-full neon-step-dot text-[11px] font-black flex items-center justify-center shrink-0">4</span>
+            <span>التأشيرة والتذاكر</span>
+          </a>
+          <a href="#sec-vehicle" id="stepInd5" class="step-chip col-span-2 sm:col-span-1 rounded-xl px-3 py-2 flex items-center gap-2 no-underline">
+            <span class="w-5 h-5 rounded-full neon-step-dot text-[11px] font-black flex items-center justify-center shrink-0">5</span>
+            <span>اختيار السيارة</span>
+          </a>
+        </div>
+      </div>
+
+      <form id="almalkiForm" class="flex flex-col gap-7" novalidate>
+
+        <!-- ======================================================== -->
+        <!-- SECTION 1: TRIP ROUTE & SCHEDULE                         -->
+        <!-- ======================================================== -->
+        <div id="sec-route" class="form-section-card">
+          <div class="section-banner px-5 sm:px-7 py-4 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3.5">
+              <div class="w-10 h-10 rounded-xl neon-num-badge font-black text-base flex items-center justify-center shrink-0">1</div>
+              <div>
+                <h2 class="text-base sm:text-lg font-black neon-section-title m-0">مسار الرحلة والموعد</h2>
+                <p class="text-xs sm:text-sm text-mintSoft font-semibold m-0 mt-0.5">حدّد نقطة الانطلاق والوصول وتاريخ وساعة التحرك (مشوار واحد أو عدة مشاوير)</p>
+              </div>
+            </div>
+            <span class="badge-req">قسم أساسي</span>
+          </div>
+
+          <div class="p-5 sm:p-7 flex flex-col gap-5">
+            <!-- Single vs Multi Trip Toggle -->
+            <div class="field-box">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-sm font-black neon-q-title">🛣️ هل تريد حجز مشوار واحد أم عدة مشاوير؟</span>
+                <span class="badge-opt">اختياري</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button type="button" id="modeSingleBtn" class="select-card active rounded-2xl p-3.5 text-right flex items-center gap-3">
+                  <span class="text-2xl">🚗</span>
+                  <div>
+                    <div class="font-black text-sm text-ivorySoft">مشوار واحد فقط</div>
+                    <div class="text-xs text-mintSoft font-semibold mt-0.5">توصيلة مباشرة من نقطة الانطلاق للوصول</div>
+                  </div>
+                </button>
+                <button type="button" id="modeMultiBtn" class="select-card rounded-2xl p-3.5 text-right flex items-center gap-3">
+                  <span class="text-2xl">🗺️</span>
+                  <div>
+                    <div class="font-black text-sm text-ivorySoft">عدة مشاوير في نفس الحجز</div>
+                    <div class="text-xs text-mintSoft font-semibold mt-0.5">مثال: مطار جدة ← مكة ← المدينة</div>
+                  </div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Quick Fill Popular Routes -->
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-extrabold text-goldSatin ml-1">⚡ مسارات جاهزة:</span>
+              <button type="button" class="quick-route px-3 py-1.5 rounded-xl bg-emeraldBox border border-emeraldLine hover:border-goldSatin/60 text-xs font-bold text-ivorySoft cursor-pointer transition"
+                      data-from="مطار الملك عبدالعزيز الدولي (جدة)" data-to="مكة المكرمة (الفندق)">✈️ مطار جدة ← مكة</button>
+              <button type="button" class="quick-route px-3 py-1.5 rounded-xl bg-emeraldBox border border-emeraldLine hover:border-goldSatin/60 text-xs font-bold text-ivorySoft cursor-pointer transition"
+                      data-from="مكة المكرمة (الفندق)" data-to="المدينة المنورة (الفندق)">🕌 مكة ← المدينة</button>
+              <button type="button" class="quick-route px-3 py-1.5 rounded-xl bg-emeraldBox border border-emeraldLine hover:border-goldSatin/60 text-xs font-bold text-ivorySoft cursor-pointer transition"
+                      data-from="مكة المكرمة (الفندق)" data-to="مطار الملك عبدالعزيز الدولي (جدة)">🛫 مكة ← مطار جدة</button>
+              <button type="button" class="quick-route px-3 py-1.5 rounded-xl bg-emeraldBox border border-emeraldLine hover:border-goldSatin/60 text-xs font-bold text-ivorySoft cursor-pointer transition"
+                      data-from="مطار الأمير محمد بن عبدالعزيز (المدينة)" data-to="المدينة المنورة (المنطقة المركزية)">✈️ مطار المدينة ← الحرم</button>
+            </div>
+
+            <!-- Dynamic Trip Legs -->
+            <div id="tripLegsContainer" class="flex flex-col gap-3.5"></div>
+
+            <button type="button" id="addTripLegBtn"
+                    class="hidden w-full py-3.5 rounded-2xl border-2 border-dashed border-goldSatin/45 text-goldSatin font-extrabold text-xs sm:text-sm hover:bg-goldSatin/10 transition cursor-pointer">
+              ＋ إضافة مشوار جديد في نفس الطلب
+            </button>
+          </div>
+        </div>
+
+        <!-- ======================================================== -->
+        <!-- SECTION 2: PASSENGERS & UNIFIED LUGGAGE BOX              -->
+        <!-- ======================================================== -->
+        <div id="sec-capacity" class="form-section-card">
+          <div class="section-banner px-5 sm:px-7 py-4 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3.5">
+              <div class="w-10 h-10 rounded-xl neon-num-badge font-black text-base flex items-center justify-center shrink-0">2</div>
+              <div>
+                <h2 class="text-base sm:text-lg font-black neon-section-title m-0">عدد الأفراد والشنط</h2>
+                <p class="text-xs sm:text-sm text-mintSoft font-semibold m-0 mt-0.5">حدّد عدد الركاب والشنط حسب الحجم لنرشّح لك السيارة الأنسب تلقائياً</p>
+              </div>
+            </div>
+            <span class="badge-req">قسم أساسي</span>
+          </div>
+
+          <div class="p-5 sm:p-7 grid grid-cols-1 md:grid-cols-12 gap-4">
+            <!-- Passengers Stepper Box -->
+            <div class="md:col-span-4 field-box flex flex-col justify-between gap-4">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <span class="text-sm font-black neon-q-title">👥 عدد الأفراد</span>
+                  <span class="badge-req">مطلوب</span>
+                </div>
+                <p class="text-xs text-mintSoft font-semibold m-0">إجمالي الكبار والأطفال المسافرين</p>
+              </div>
+              <div class="flex items-center justify-between bg-emeraldInput border border-emeraldLine rounded-2xl px-3.5 py-3">
+                <button type="button" class="stepper-btn" data-step="pax" data-dir="-1" aria-label="تقليل الأفراد">−</button>
+                <div class="text-center">
+                  <span id="valPax" class="text-3xl font-black text-goldSatin tabular-nums">4</span>
+                  <div class="text-[11px] text-mintSoft font-bold">أفراد</div>
+                </div>
+                <button type="button" class="stepper-btn" data-step="pax" data-dir="1" aria-label="زيادة الأفراد">+</button>
+              </div>
+            </div>
+
+            <!-- Unified Single Luggage Box With Approximate Weights -->
+            <div class="md:col-span-8 field-box">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div>
+                  <span class="text-sm font-black neon-q-title">🧳 عدد الشنط وأحجامها</span>
+                  <p class="text-xs text-mintSoft font-semibold m-0 mt-0.5">استخدم (+ / −) بجانب كل حجم حسب الوزن التقريبي</p>
+                </div>
+                <span id="totalBagsBadge" class="text-xs font-extrabold text-goldSatin bg-emeraldInput border border-goldSatin/40 px-3 py-1 rounded-full">الإجمالي: 5 شنط</span>
+              </div>
+
+              <div class="flex flex-col divide-y divide-emeraldLine/60 bg-emeraldInput border border-emeraldLine rounded-2xl px-4">
+                <div class="py-3 flex items-center justify-between gap-2">
+                  <div class="text-xs sm:text-sm font-extrabold text-ivorySoft">
+                    شنط كبيرة <span class="text-mintSoft font-semibold">(20 – 30 كجم)</span>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <button type="button" class="stepper-btn" data-step="bagL" data-dir="-1" aria-label="تقليل الشنط الكبيرة">−</button>
+                    <span id="valBagL" class="w-7 text-center text-lg font-black text-goldSatin tabular-nums">2</span>
+                    <button type="button" class="stepper-btn" data-step="bagL" data-dir="1" aria-label="زيادة الشنط الكبيرة">+</button>
+                  </div>
+                </div>
+                <div class="py-3 flex items-center justify-between gap-2">
+                  <div class="text-xs sm:text-sm font-extrabold text-ivorySoft">
+                    شنط متوسطة <span class="text-mintSoft font-semibold">(12 – 20 كجم)</span>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <button type="button" class="stepper-btn" data-step="bagM" data-dir="-1" aria-label="تقليل الشنط المتوسطة">−</button>
+                    <span id="valBagM" class="w-7 text-center text-lg font-black text-ivorySoft tabular-nums">2</span>
+                    <button type="button" class="stepper-btn" data-step="bagM" data-dir="1" aria-label="زيادة الشنط المتوسطة">+</button>
+                  </div>
+                </div>
+                <div class="py-3 flex items-center justify-between gap-2">
+                  <div class="text-xs sm:text-sm font-extrabold text-ivorySoft">
+                    شنط صغيرة <span class="text-mintSoft font-semibold">(5 – 10 كجم)</span>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <button type="button" class="stepper-btn" data-step="bagS" data-dir="-1" aria-label="تقليل الشنط الصغيرة">−</button>
+                    <span id="valBagS" class="w-7 text-center text-lg font-black text-emerald-300 tabular-nums">1</span>
+                    <button type="button" class="stepper-btn" data-step="bagS" data-dir="1" aria-label="زيادة الشنط الصغيرة">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ======================================================== -->
+        <!-- SECTION 3: CONTACT & PASSENGER NAMES                     -->
+        <!-- ======================================================== -->
+        <div id="sec-contact" class="form-section-card">
+          <div class="section-banner px-5 sm:px-7 py-4 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3.5">
+              <div class="w-10 h-10 rounded-xl neon-num-badge font-black text-base flex items-center justify-center shrink-0">3</div>
+              <div>
+                <h2 class="text-base sm:text-lg font-black neon-section-title m-0">بيانات التواصل وأسماء المسافرين</h2>
+                <p class="text-xs sm:text-sm text-mintSoft font-semibold m-0 mt-0.5">اكتب اسم صاحب الحجز وأسماء المسافرين لتجهيز الاستقبال وتصاريح النقل</p>
+              </div>
+            </div>
+            <span class="badge-req">قسم أساسي</span>
+          </div>
+
+          <div class="p-5 sm:p-7 flex flex-col gap-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="field-box">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <label for="custName" class="text-sm font-black neon-q-title">👤 اسم صاحب الحجز</label>
+                  <span class="badge-req">مطلوب</span>
+                </div>
+                <input id="custName" type="text" class="luxury-input" placeholder="مثال: أحمد محمد علي" required />
+              </div>
+
+              <div class="field-box">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <label for="custPhone" class="text-sm font-black neon-q-title">📱 رقم الجوال / واتساب</label>
+                  <span class="badge-opt">اختياري</span>
+                </div>
+                <input id="custPhone" type="tel" dir="ltr" class="luxury-input text-left" placeholder="+966 5X XXX XXXX" />
+              </div>
+            </div>
+
+            <div class="field-box">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <label for="passengerNames" class="text-sm font-black neon-q-title">🧾 أسماء المسافرين / المرافقين</label>
+                <span class="badge-opt">مُوصى به</span>
+              </div>
+              <textarea id="passengerNames" rows="2" class="luxury-input" placeholder="مثال: 1- أحمد محمد، 2- فاطمة علي، 3- عبدالله أحمد، 4- سارة أحمد"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- ======================================================== -->
+        <!-- SECTION 4: REQUIRED VISA, TICKET FILES, ADDONS & NOTES   -->
+        <!-- ======================================================== -->
+        <div id="sec-optional" class="form-section-card">
+          <div class="section-banner px-5 sm:px-7 py-4 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3.5">
+              <div class="w-10 h-10 rounded-xl neon-num-badge font-black text-base flex items-center justify-center shrink-0">4</div>
+              <div>
+                <h2 class="text-base sm:text-lg font-black neon-section-title m-0">نوع التأشيرة ومرفقات التذاكر</h2>
+                <p class="text-xs sm:text-sm text-mintSoft font-semibold m-0 mt-0.5">اختيار نوع التأشيرة إجباري، ويمكنك رفع ملفات التذاكر أو إضافة أي ملاحظات اختيارية</p>
+              </div>
+            </div>
+            <span class="badge-req">التأشيرة مطلوبة</span>
+          </div>
+
+          <div class="p-5 sm:p-7 flex flex-col gap-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="field-box flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between gap-2 mb-2">
+                    <label for="visaType" class="text-sm font-black neon-q-title">🛂 نوع التأشيرة</label>
+                    <span class="badge-req">مطلوب</span>
+                  </div>
+                  <p class="text-xs text-mintSoft font-semibold mt-0 mb-3">إجباري لترتيب الاستقبال وتصاريح النقل بدقة</p>
+                </div>
+                <select id="visaType" class="luxury-input" required>
+                  <option value="">— اختر نوع التأشيرة (مطلوب) —</option>
+                  <option value="تأشيرة عمرة">تأشيرة عمرة</option>
+                  <option value="تأشيرة حج">تأشيرة حج</option>
+                  <option value="تأشيرة سياحة">تأشيرة سياحة</option>
+                  <option value="تأشيرة زيارة عائلية / شخصية">تأشيرة زيارة عائلية / شخصية</option>
+                  <option value="تأشيرة عمل / مؤتمرات">تأشيرة عمل / مؤتمرات</option>
+                  <option value="مقيم / مواطن">مقيم / مواطن</option>
+                </select>
+              </div>
+
+              <!-- Ticket PDF / Image Upload Field (Replaces Flight Number) -->
+              <div class="field-box flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <label for="ticketFilesInput" class="text-sm font-black neon-q-title">🎫 رفع تذاكر الطيران (PDF أو صور)</label>
+                  <span class="badge-opt">اختياري</span>
+                </div>
+                <label id="ticketDropZone" for="ticketFilesInput"
+                       class="flex flex-col items-center justify-center gap-1.5 rounded-2xl border-2 border-dashed border-goldSatin/40 bg-emeraldInput hover:bg-[#06221a] hover:border-goldSatin px-4 py-4 text-center cursor-pointer transition">
+                  <span class="text-2xl">📎</span>
+                  <span class="text-xs sm:text-sm font-extrabold text-goldSatin">اضغط لاختيار ملفات PDF أو صور التذاكر</span>
+                  <span class="text-[11px] font-semibold text-mintSoft/80">يدعم PDF, JPG, PNG — يمكنك رفع أكثر من ملف أو صورة</span>
+                  <input id="ticketFilesInput" type="file" accept=".pdf,application/pdf,image/*" multiple class="hidden" />
+                </label>
+                <div id="ticketFilesList" class="hidden flex-col gap-1.5 mt-1"></div>
+              </div>
+            </div>
+
+            <div class="field-box">
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-sm font-black neon-q-title">⭐ خدمات راحة إضافية</span>
+                <span class="badge-opt">اختياري</span>
+              </div>
+              <div id="addonChipsWrap" class="flex flex-wrap gap-2">
+                <button type="button" class="addon-chip rounded-xl px-3.5 py-2 text-xs font-bold" data-addon="استقبال بلافتة بالاسم في المطار">🪧 استقبال بلافتة بالاسم</button>
+                <button type="button" class="addon-chip rounded-xl px-3.5 py-2 text-xs font-bold" data-addon="توفير مقعد أطفال">👶 مقعد أطفال</button>
+                <button type="button" class="addon-chip rounded-xl px-3.5 py-2 text-xs font-bold" data-addon="توقف في الميقات للإحرام">🕌 توقف في الميقات</button>
+                <button type="button" class="addon-chip rounded-xl px-3.5 py-2 text-xs font-bold" data-addon="مساحة لكرسي متحرك">♿ مساحة كرسي متحرك</button>
+              </div>
+            </div>
+
+            <div class="field-box">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <label for="custNotes" class="text-sm font-black neon-q-title">📝 ملاحظات إضافية للسائق أو الحجز</label>
+                <span class="badge-opt">اختياري</span>
+              </div>
+              <textarea id="custNotes" rows="2" class="luxury-input" placeholder="مثال: اسم الفندق بالتحديد، رقم الصالة في المطار، أو أي طلب خاص..."></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- ======================================================== -->
+        <!-- SECTION 5 (FINAL): PREFERRED VEHICLE SELECTION           -->
+        <!-- ======================================================== -->
+        <div id="sec-vehicle" class="form-section-card">
+          <div class="section-banner px-5 sm:px-7 py-4 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3.5">
+              <div class="w-10 h-10 rounded-xl neon-num-badge font-black text-base flex items-center justify-center shrink-0">5</div>
+              <div>
+                <h2 class="text-base sm:text-lg font-black neon-section-title m-0">السيارة التي تفضل حجزها</h2>
+                <p class="text-xs sm:text-sm text-mintSoft font-semibold m-0 mt-0.5">الخطوة الأخيرة: اختر سيارتك المفضلة أو اعتمد الترشيح الذكي المناسب لعددكم وشنطكم</p>
+              </div>
+            </div>
+            <span class="badge-req">قسم أساسي</span>
+          </div>
+
+          <div class="p-5 sm:p-7 flex flex-col gap-5">
+            <!-- Refined Royal Emerald Smart Recommendation Strip -->
+            <div id="smartRecBar" class="rounded-2xl px-4 py-3.5 bg-gradient-to-l from-[#0f4536] to-[#082b22] text-ivorySoft border border-goldSatin/40 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm shadow-lg">
+              <div class="flex items-center gap-2.5">
+                <span class="text-lg text-goldSatin">✦</span>
+                <span id="smartRecText" class="font-bold text-ivorySoft">الترشيح الأنسب لكم: هيونداي ستاريا VIP</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" id="applySmartRecBtn" class="btn-gold px-3.5 py-1.5 rounded-xl text-xs">
+                  ✓ اعتماد الترشيح
+                </button>
+                <button type="button" id="previewRecInFleetBtn" class="px-3.5 py-1.5 rounded-xl bg-emeraldInput/80 border border-goldSatin/35 text-goldSatin font-bold text-xs hover:bg-emeraldBox cursor-pointer">
+                  📷 معاينة صورها
+                </button>
+              </div>
+            </div>
+
+            <!-- Vehicle Selection Grid -->
+            <div class="field-box">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div class="flex items-center gap-2">
+                  <span class="text-sm font-black neon-q-title">🚘 ما هي السيارة التي تفضل حجزها؟</span>
+                  <span class="badge-req">مطلوب</span>
+                </div>
+                <button type="button" class="text-xs font-extrabold text-goldSatin underline cursor-pointer" data-jump="fleet">
+                  افتح معرض الصور الكامل للمقارنة ⬅
+                </button>
+              </div>
+              <div id="formVehicleCards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inline Validation Alert -->
+        <div id="formErrorBox" class="hidden rounded-2xl bg-red-950/85 border border-red-400/55 px-5 py-4 text-sm font-bold text-red-100 leading-relaxed"></div>
+
+        <!-- Sleek Royal Emerald Live Summary + WhatsApp CTA Bar -->
+        <div class="surface-card rounded-3xl p-5 sm:p-6 border border-goldSatin/40 flex flex-col gap-3.5">
+          <div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
+            <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm">
+              <span class="px-3.5 py-2 rounded-xl bg-emeraldInput border border-goldSatin/40 font-extrabold text-goldSatin" id="liveSumVehicle">🚘 ستاريا VIP</span>
+              <span class="px-3.5 py-2 rounded-xl bg-emeraldInput border border-emeraldLine font-bold text-ivorySoft" id="liveSumPax">👥 4 أفراد • 🧳 5 شنط</span>
+              <span class="px-3.5 py-2 rounded-xl bg-emeraldInput border border-emeraldLine font-bold text-mintSoft" id="liveSumTrips">📍 مشوار واحد</span>
+            </div>
+            <button type="submit" class="btn-wa rounded-2xl px-8 py-4 text-sm sm:text-base flex items-center justify-center gap-2 shrink-0">
+              <span>إرسال الحجز مباشرةً على واتساب</span>
+              <span>💬</span>
+            </button>
+          </div>
+          <div class="text-xs text-mintSoft font-semibold pt-2 border-t border-emeraldLine/50 flex items-center gap-2">
+            <span class="text-goldSatin">✓</span>
+            <span>عند الضغط على إرسال ستُفتح محادثة الواتساب المباشرة الخاصة بنا برقمنا فقط مع تجهيز <strong>ملف PDF</strong> و<strong>صورة PNG عالية الوضوح</strong> للحجز.</span>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- TAB 2: REAL FLEET SHOWROOM (FULL PAGE VIEW + ALBUM MAPPER)   -->
+    <!-- ============================================================ -->
+    <section id="view-fleet" class="tab-view">
+
+      <!-- 6 Vehicle Selector Bar -->
+      <div id="fleetTabs" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-5"></div>
+
+      <!-- Full-Page Showroom Stage + Executive Emerald Spec Card -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <!-- Real Photo Studio Column -->
+        <div class="lg:col-span-8 flex flex-col gap-3.5">
+          <div class="photo-stage-wrap">
+            <div id="photoStage" class="photo-stage">
+              <div id="photoLoader" class="photo-loader">
+                <div class="w-10 h-10 rounded-full border-4 border-goldSatin/30 border-t-goldSatin animate-spin"></div>
+                <span class="text-xs font-bold text-goldSatin">جاري تحميل الصورة عالية الدقة...</span>
+              </div>
+
+              <img id="mainPhotoImg" src="" alt="صورة واقعية للسيارة" referrerpolicy="no-referrer" />
+              <div class="photo-stage-sheen"></div>
+              <div class="photo-stage-vignette"></div>
+
+              <div class="absolute top-3.5 right-3.5 z-10 px-3.5 py-1.5 rounded-xl bg-emeraldBase/85 border border-goldSatin/45 backdrop-blur-md pointer-events-none">
+                <div id="photoAngleBadge" class="text-xs sm:text-sm font-extrabold text-goldSatin">📷 منظور 1</div>
+              </div>
+
+              <div class="absolute top-3.5 left-3.5 z-10 flex items-center gap-1.5">
+                <span id="photoCounterBadge" class="px-2.5 py-1.5 rounded-xl bg-emeraldBase/75 border border-white/15 text-xs font-bold text-white backdrop-blur-sm tabular-nums">1 / 6</span>
+                <button id="openLightboxBtn" type="button"
+                        class="px-3 py-1.5 rounded-xl bg-emeraldBase/85 border border-goldSatin/45 text-goldSatin text-xs font-bold hover:bg-goldSatin hover:text-emeraldBase transition cursor-pointer">
+                  🔍 تكبير HD
+                </button>
+              </div>
+
+              <button id="prevPhotoBtn" type="button" class="stage-arrow-btn right-3" aria-label="الزاوية السابقة">›</button>
+              <button id="nextPhotoBtn" type="button" class="stage-arrow-btn left-3" aria-label="الزاوية التالية">‹</button>
+
+              <div class="absolute bottom-3.5 inset-x-4 z-10 flex flex-wrap items-end justify-between gap-2 pointer-events-none">
+                <div>
+                  <div id="photoCaptionTitle" class="text-sm sm:text-base font-black text-white drop-shadow"></div>
+                  <div id="photoCaptionSub" class="text-[11px] sm:text-xs font-semibold text-mintSoft drop-shadow mt-0.5"></div>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-emeraldBase/85 border border-goldSatin/40 text-[11px] font-bold text-goldSatin">
+                  ✓ 6 منظورات لنفس السيارة
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6 Angle Perspective Pills -->
+          <div id="anglePillsWrap" class="grid grid-cols-3 sm:grid-cols-6 gap-2"></div>
+
+          <!-- 6 Thumbnail Strip -->
+          <div id="photoThumbsStrip" class="grid grid-cols-3 sm:grid-cols-6 gap-2"></div>
+
+          <!-- Subtle Illustrative Photos Disclaimer -->
+          <p class="text-[11px] text-mintSoft/65 font-semibold px-1.5 m-0 leading-relaxed">
+            ⓘ تنويه بسيط: الصور المعروضة توضيحية للفئة فقط؛ وقد يختلف اللون أو سنة الموديل أو بعض التفاصيل الداخلية قليلاً على أرض الواقع مع ضمان نفس الفئة والنظافة ومستوى الراحة.
+          </p>
+
+          <!-- Owner Quick Photo Tools Bar -->
+          <div class="surface-card rounded-2xl px-4 py-3 flex flex-wrap items-center justify-between gap-2.5 text-xs">
+            <span class="text-mintSoft font-bold">🛠️ إدارة صور الأسطول (للمالك):</span>
+            <div class="flex flex-wrap items-center gap-2">
+              <button id="openAlbumMapperBtn" type="button"
+                      class="btn-emerald px-3.5 py-2 rounded-xl text-xs">
+                🔄 مطابقة وترتيب ألبومات السيارات الست
+              </button>
+              <label for="ownerPhotoInput" class="px-3 py-2 rounded-xl bg-emeraldBox border border-emeraldLine text-ivorySoft font-bold hover:border-goldSatin/50 cursor-pointer">
+                📷 استبدال هذه الزاوية
+              </label>
+              <input id="ownerPhotoInput" type="file" accept="image/*" class="hidden" />
+              <button id="resetCustomPhotosBtn" type="button" class="hidden px-2.5 py-2 rounded-xl bg-red-950/70 border border-red-400/40 text-red-200 font-bold cursor-pointer">
+                ↺ استعادة
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Executive Royal Emerald Specs & Seat Blueprint Card -->
+        <div class="lg:col-span-4 surface-card rounded-3xl p-5 sm:p-6 flex flex-col gap-4 border-goldSatin/25">
+          <div>
+            <span id="specBadge" class="inline-block px-3 py-1 rounded-full bg-goldSatin/15 border border-goldSatin/40 text-goldSatin text-xs font-extrabold mb-2"></span>
+            <h2 id="specTitle" class="text-xl font-black text-ivorySoft m-0"></h2>
+            <p id="specDesc" class="text-xs sm:text-sm text-mintSoft font-semibold leading-relaxed mt-2 mb-0"></p>
+          </div>
+
+          <!-- Capacity Highlight Cards -->
+          <div class="grid grid-cols-2 gap-2.5">
+            <div class="rounded-2xl bg-emeraldBox border border-emeraldLine p-3 text-center">
+              <div class="text-xs text-mintSoft font-bold mb-1">👥 سعة الأفراد</div>
+              <div id="specPax" class="text-base font-black text-goldSatin"></div>
+            </div>
+            <div class="rounded-2xl bg-emeraldBox border border-emeraldLine p-3 text-center">
+              <div class="text-xs text-mintSoft font-bold mb-1">💺 توزيع المقاعد</div>
+              <div id="specSeats" class="text-xs sm:text-sm font-black text-ivorySoft"></div>
+            </div>
+          </div>
+
+          <!-- Visual Seat-Row Layout Blueprint -->
+          <div class="rounded-2xl bg-emeraldBox border border-emeraldLine p-3.5">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-black text-goldSatin">🗺️ مخطط صفوف الكراسي الداخلية</span>
+              <span id="specRowsCount" class="text-[11px] font-bold text-mintSoft"></span>
+            </div>
+            <div id="seatMapBlueprint" class="flex flex-col gap-1.5"></div>
+          </div>
+
+          <!-- Luggage Capacity Breakdown -->
+          <div class="rounded-2xl bg-emeraldBox border border-emeraldLine p-3.5">
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+              <span class="text-xs font-black text-goldSatin">🧳 سعة الشنط الفعلية (تقريبي)</span>
+              <span id="specBagVol" class="text-[10px] font-bold text-mintSoft bg-emeraldInput border border-emeraldLine/80 px-2 py-0.5 rounded-md"></span>
+            </div>
+            <div id="specBagsGrid" class="flex flex-col gap-2"></div>
+          </div>
+
+          <!-- Key Features -->
+          <div>
+            <div class="text-xs font-black text-mintSoft mb-2">✦ أهم تجهيزات الراحة</div>
+            <div id="specFeatures" class="flex flex-wrap gap-1.5"></div>
+          </div>
+
+          <button id="bookSelectedCarBtn" type="button" class="btn-gold w-full rounded-2xl py-3.5 text-sm font-black">
+            ✓ اختر هذه السيارة وانتقل للحجز
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- TAB 3: CLEAN EXECUTIVE SERVICES VIEW                         -->
+    <!-- ============================================================ -->
+    <section id="view-services" class="tab-view">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-6">
+        <div class="surface-card rounded-3xl p-6 flex gap-4 items-start border-goldSatin/20">
+          <div class="w-12 h-12 shrink-0 rounded-2xl bg-emeraldBox border border-goldSatin/30 flex items-center justify-center text-2xl">✈️</div>
+          <div>
+            <h3 class="text-base sm:text-lg font-black text-goldSatin mb-1.5">استقبال وتوصيل المطارات</h3>
+            <p class="text-xs sm:text-sm text-mintSoft font-semibold leading-relaxed m-0">استقبال من بوابة الوصول بلافتة ترحيب ومتابعة موعد الرحلة الجوية، وتوصيل مريح لبوابة المغادرة في موعدك.</p>
+          </div>
+        </div>
+
+        <div class="surface-card rounded-3xl p-6 flex gap-4 items-start border-goldSatin/20">
+          <div class="w-12 h-12 shrink-0 rounded-2xl bg-emeraldBox border border-goldSatin/30 flex items-center justify-center text-2xl">🗺️</div>
+          <div>
+            <h3 class="text-base sm:text-lg font-black text-goldSatin mb-1.5">التنقل بين المدن الخمس</h3>
+            <p class="text-xs sm:text-sm text-mintSoft font-semibold leading-relaxed m-0">توصيل مباشر ومريح بين مكة المكرمة، جدة، المدينة المنورة، الرياض، والدمام بأي عدد أفراد وشنط.</p>
+          </div>
+        </div>
+
+        <div class="surface-card rounded-3xl p-6 flex gap-4 items-start border-goldSatin/20">
+          <div class="w-12 h-12 shrink-0 rounded-2xl bg-emeraldBox border border-goldSatin/30 flex items-center justify-center text-2xl">🕌</div>
+          <div>
+            <h3 class="text-base sm:text-lg font-black text-goldSatin mb-1.5">رحلات المزارات والسياحة</h3>
+            <p class="text-xs sm:text-sm text-mintSoft font-semibold leading-relaxed m-0">جولات خاصة للمزارات التاريخية والمعالم الدينية بمرونة كاملة في الوقت وخصوصية تامة للعائلات.</p>
+          </div>
+        </div>
+
+        <div class="surface-card rounded-3xl p-6 flex gap-4 items-start border-goldSatin/20">
+          <div class="w-12 h-12 shrink-0 rounded-2xl bg-emeraldBox border border-goldSatin/30 flex items-center justify-center text-2xl">🏢</div>
+          <div>
+            <h3 class="text-base sm:text-lg font-black text-goldSatin mb-1.5">توصيل الشركات والوفود</h3>
+            <p class="text-xs sm:text-sm text-mintSoft font-semibold leading-relaxed m-0">نقل الموظفين والضيوف والمؤتمرات بسيارات حديثة وحافلات كوستر — حجز فوري وقت ما تحتاج بدون عقود شهرية.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="surface-card rounded-3xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4 border border-goldSatin/35">
+        <div class="text-center sm:text-right">
+          <div class="text-base font-black text-goldSatin">مكة ✦ جدة ✦ المدينة ✦ الرياض ✦ الدمام</div>
+          <div class="text-xs sm:text-sm text-mintSoft font-semibold mt-1">خصم خاص يصل إلى 10% عند الحجز المسبق • متاحون 24/7</div>
+        </div>
+        <div class="flex flex-wrap justify-center gap-2.5">
+          <button type="button" class="btn-gold rounded-2xl px-6 py-3 text-sm" data-jump="booking">📝 ابدأ الحجز الآن</button>
+          <a href="https://wa.me/966559009692" target="_blank" rel="noopener" class="btn-wa rounded-2xl px-6 py-3 text-sm no-underline">💬 تواصل واتساب</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtle Bottom Site Note -->
+    <div class="mt-10 pt-4 border-t border-emeraldLine/30 text-center text-[11px] text-mintSoft/55 font-semibold">
+      المالكي للتوصيل الراقي • الصور المعروضة في الموقع توضيحية وقد تختلف بعض التفاصيل البسيطة عن الواقع مع الحفاظ على نفس الفئة والجودة.
+    </div>
+  </main>
+
+  <!-- ============================================================ -->
+  <!-- VISUAL 6-ALBUM TO VEHICLE MAPPER MODAL (OWNER TOOL)          -->
+  <!-- ============================================================ -->
+  <div id="albumMapperModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-3 sm:p-5 overflow-y-auto">
+    <div class="surface-card w-full max-w-4xl rounded-3xl p-5 sm:p-6 my-auto relative border border-goldSatin/35">
+      <button id="closeMapperBtn" type="button"
+              class="absolute top-4 left-4 w-9 h-9 rounded-full bg-emeraldBox border border-goldSatin/35 text-goldSatin font-black cursor-pointer">✕</button>
+
+      <div class="mb-4 pl-10">
+        <h3 class="text-lg font-black text-goldSatin m-0">🔄 مطابقة ألبومات الصور الـ 6 بالسيارات الصحيحة</h3>
+        <p class="text-xs sm:text-sm text-mintSoft font-semibold mt-1 mb-0">
+          صوّر هذه النافذة (لقطة شاشة) وأرسلها لي في الشات وسأثبّت لك كل سيارة في مكانها الصحيح نهائياً، أو اختر السيارة أسفل كل صورة واضغط <strong>حفظ</strong>.
+        </p>
+      </div>
+
+      <div id="albumMapperGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 mb-5"></div>
+
+      <div class="flex flex-wrap items-center justify-end gap-2.5">
+        <button id="copyAlbumMapBtn" type="button"
+                class="px-4 py-3 rounded-2xl bg-emeraldBox border border-emeraldLine text-ivorySoft text-xs sm:text-sm font-bold hover:border-goldSatin/50 cursor-pointer">
+          📋 نسخ كود الترتيب لإرساله هنا
+        </button>
+        <button id="saveAlbumMapBtn" type="button"
+                class="btn-gold px-6 py-3 rounded-2xl text-xs sm:text-sm">
+          ✓ حفظ وتطبيق الترتيب فوراً
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- HOW-TO-USE QUICK GUIDE MODAL                                 -->
+  <!-- ============================================================ -->
+  <div id="helpModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="surface-card w-full max-w-lg rounded-3xl p-6 relative border border-goldSatin/35">
+      <button id="closeHelpBtn" type="button"
+              class="absolute top-4 left-4 w-9 h-9 rounded-full bg-emeraldBox border border-goldSatin/35 text-goldSatin font-black cursor-pointer">✕</button>
+      <h3 class="text-lg font-black text-goldSatin mb-4">طريقة استخدام الموقع في 3 خطوات سهلة</h3>
+      <div class="flex flex-col gap-3 text-xs sm:text-sm text-mintSoft font-semibold">
+        <div class="rounded-2xl bg-emeraldBox border border-emeraldLine p-3.5">
+          <div class="font-black text-ivorySoft mb-1">1. شاهد صور السيارات الحقيقية من كل الزوايا</div>
+          <div>اضغط تبويب <strong class="text-goldSatin">«استعراض الأسطول»</strong> لمشاهدة 6 منظورات واقعية لكل سيارة مع سعة الأفراد والشنط ومخطط الكراسي الداخلي.</div>
+        </div>
+        <div class="rounded-2xl bg-emeraldBox border border-emeraldLine p-3.5">
+          <div class="font-black text-ivorySoft mb-1">2. عبّئ الأقسام المرقّمة بوضوح</div>
+          <div>في تبويب <strong class="text-goldSatin">«تعبئة بيانات الحجز»</strong> حدّد المسار والموعد، ثم عدد الأفراد والشنط، ثم اسم صاحب الحجز والمسافرين.</div>
+        </div>
+        <div class="rounded-2xl bg-emeraldBox border border-emeraldLine p-3.5">
+          <div class="font-black text-ivorySoft mb-1">3. أرسل ملف الحجز الجاهز في واتساب</div>
+          <div>فور الضغط على التأكيد، يجهّز الموقع <strong class="text-goldSatin">بطاقة حجز (صورة PNG) + ملف نصي + رسالة منسّقة</strong> لإرسالها مباشرة في نفس محادثة واتساب.</div>
+        </div>
+      </div>
+      <button id="helpGotItBtn" type="button" class="btn-gold w-full rounded-2xl py-3.5 text-sm mt-5">فهمت، ابدأ الآن ✓</button>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- FULLSCREEN HD PHOTO LIGHTBOX MODAL                           -->
+  <!-- ============================================================ -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/92 backdrop-blur-md p-3 sm:p-6">
+    <button id="closeLightboxBtn" type="button"
+            class="absolute top-4 left-4 z-20 px-4 py-2 rounded-full bg-emeraldCard border border-goldSatin/50 text-goldSatin text-xs sm:text-sm font-black cursor-pointer">
+      ✕ إغلاق
+    </button>
+    <button id="lbPrevBtn" type="button" class="stage-arrow-btn right-4 z-20" aria-label="الصورة السابقة">›</button>
+    <button id="lbNextBtn" type="button" class="stage-arrow-btn left-4 z-20" aria-label="الصورة التالية">‹</button>
+    <div class="max-w-5xl w-full flex flex-col items-center gap-3">
+      <img id="lightboxImg" src="" alt="تكبير صورة السيارة" referrerpolicy="no-referrer"
+           class="max-h-[80vh] max-w-full rounded-2xl border border-goldSatin/35 shadow-2xl object-contain bg-black" />
+      <div class="text-center">
+        <div id="lightboxTitle" class="text-sm sm:text-base font-black text-goldSatin"></div>
+        <div id="lightboxSub" class="text-xs text-mintSoft mt-0.5"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- BOOKING CONFIRMATION & WHATSAPP FILE SHARE MODAL             -->
+  <!-- ============================================================ -->
+  <div id="confirmModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/82 backdrop-blur-sm p-3 sm:p-5 overflow-y-auto">
+    <div class="surface-card w-full max-w-2xl rounded-3xl p-5 sm:p-6 my-auto relative border border-goldSatin/40">
+      <button id="closeModalBtn" type="button"
+              class="absolute top-4 left-4 w-9 h-9 rounded-full bg-emeraldBox border border-goldSatin/35 text-goldSatin font-black cursor-pointer">✕</button>
+
+      <div class="text-center mb-4">
+        <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 text-xs font-extrabold mb-1.5">
+          ✓ تم تجهيز بيانات وملف الحجز بنجاح
+        </div>
+        <h3 class="text-lg sm:text-xl font-black text-goldSatin m-0">أرسل حجزك الآن على واتساب مباشرةً</h3>
+        <p class="text-xs text-mintSoft font-semibold mt-1 mb-0">تم فتح محادثتنا على واتساب تلقائياً — ويمكنك أيضاً إرفاق ملف الحجز (PDF) أو بطاقة الصورة (PNG) في نفس المحادثة</p>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden border border-goldSatin/40 bg-[#02120e] mb-4 shadow-xl">
+        <canvas id="voucherCanvas" class="w-full h-auto block"></canvas>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-2.5">
+        <a id="sendWhatsAppLink" href="#" target="_blank" rel="noopener"
+           class="btn-wa rounded-2xl py-3.5 px-4 text-sm text-center flex items-center justify-center gap-2 no-underline">
+          <span>💬 فتح محادثة واتساب وإرسال البيانات</span>
+        </a>
+        <button id="sharePdfBtn" type="button"
+                class="btn-gold rounded-2xl py-3.5 px-4 text-sm flex items-center justify-center gap-2">
+          <span>📄 إرسال / تحميل ملف الحجز (PDF)</span>
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+        <button id="downloadPngBtn" type="button"
+                class="rounded-xl py-2.5 px-4 bg-emeraldBox border border-goldSatin/40 text-goldSatin text-xs font-extrabold hover:bg-[#144a3b] cursor-pointer">
+          🖼️ تحميل / مشاركة بطاقة الحجز (PNG واضح)
+        </button>
+        <button id="copySummaryBtn" type="button"
+                class="rounded-xl py-2.5 px-4 bg-emeraldBox border border-emeraldLine text-ivorySoft text-xs font-bold hover:border-goldSatin/50 cursor-pointer">
+          📋 نسخ ملخص الحجز النصي
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // ============================================================
+      // 1. CONSTANTS, 6 UPLOADED PHOTO ALBUMS & FLEET SPECIFICATIONS
+      // ============================================================
+      const DEFAULT_WHATSAPP_NUMBER = '966559009692';
+      // Supports dynamic WhatsApp routing via URL parameter (e.g. ?wa=966559009692)
+      const urlParams = new URLSearchParams(window.location.search);
+      const customWaParam = (urlParams.get('wa') || '').replace(/[^\d]/g, '');
+      const WHATSAPP_NUMBER = customWaParam.length >= 9 ? customWaParam : DEFAULT_WHATSAPP_NUMBER;
+      const DRAFT_KEY = 'almalki_booking_draft_v3';
+      const CUSTOM_PHOTOS_KEY = 'almalki_custom_fleet_photos_v3';
+      const ALBUM_MAP_KEY = 'almalki_album_vehicle_map_v2';
+      const ARABIC_DAYS = ['الأحد', 'الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+
+      // All 6 Uploaded Photo Albums (6 Angles Each = 36 Photos — Verified & Matched to Each Vehicle)
+      const PHOTO_ALBUMS = {
+        alb_08b9: {
+          code: 'ألبوم ستاريا VIP (08b9)',
+          urls: [
+            'https://i.ibb.co/gsKpt9v/Gemini-Generated-Image-08b974312087380c.jpg',
+            'https://i.ibb.co/4Zx0XhDr/Gemini-Generated-Image-08b974312087380c-1.jpg',
+            'https://i.ibb.co/pBX9fQkX/Gemini-Generated-Image-08b974312087380c-2.jpg',
+            'https://i.ibb.co/Myy6YhqC/Gemini-Generated-Image-08b974312087380c-3.jpg',
+            'https://i.ibb.co/ymptw8g0/Gemini-Generated-Image-08b974312087380c-4.jpg',
+            'https://i.ibb.co/KzWSXW0d/Gemini-Generated-Image-08b974312087380c-5.jpg'
+          ]
+        },
+        alb_8f5a: {
+          code: 'ألبوم حافلة كوستر (8f5a)',
+          urls: [
+            'https://i.ibb.co/GQyWLqhd/Gemini-Generated-Image-8f5a752f9b623011.jpg',
+            'https://i.ibb.co/5Wt7JPvG/Gemini-Generated-Image-8f5a752f9b623011-1.jpg',
+            'https://i.ibb.co/v6SJqmPx/Gemini-Generated-Image-8f5a752f9b623011-2.jpg',
+            'https://i.ibb.co/GvpdqLYk/Gemini-Generated-Image-8f5a752f9b623011-3.jpg',
+            'https://i.ibb.co/zhgmyhf6/Gemini-Generated-Image-8f5a752f9b623011-4.jpg',
+            'https://i.ibb.co/bgLwCmj0/Gemini-Generated-Image-8f5a752f9b623011-5.jpg'
+          ]
+        },
+        alb_243b: {
+          code: 'ألبوم ستاركس H1 (243b)',
+          urls: [
+            'https://i.ibb.co/Jj8sz4V8/Gemini-Generated-Image-243b42a0b68c9b67.jpg',
+            'https://i.ibb.co/qLtFPvDy/Gemini-Generated-Image-243b42a0b68c9b67-1.jpg',
+            'https://i.ibb.co/HTcrJnNN/Gemini-Generated-Image-243b42a0b68c9b67-2.jpg',
+            'https://i.ibb.co/jP3MdwnN/Gemini-Generated-Image-243b42a0b68c9b67-3.jpg',
+            'https://i.ibb.co/xtWX45rN/Gemini-Generated-Image-243b42a0b68c9b67-4.jpg',
+            'https://i.ibb.co/8L3stkMS/Gemini-Generated-Image-243b42a0b68c9b67-5.jpg'
+          ]
+        },
+        alb_b077: {
+          code: 'ألبوم تويوتا هايس (b077)',
+          urls: [
+            'https://i.ibb.co/rRpv9c8b/Gemini-Generated-Image-b07752dda5ad7b2c.jpg',
+            'https://i.ibb.co/cXs9VWzd/Gemini-Generated-Image-b07752dda5ad7b2c-1.jpg',
+            'https://i.ibb.co/5gXFRQhQ/Gemini-Generated-Image-b07752dda5ad7b2c-2.jpg',
+            'https://i.ibb.co/Y7bPjtRB/Gemini-Generated-Image-b07752dda5ad7b2c-3.jpg',
+            'https://i.ibb.co/XkpK9TTm/Gemini-Generated-Image-b07752dda5ad7b2c-4.jpg',
+            'https://i.ibb.co/nJdZGxT/Gemini-Generated-Image-b07752dda5ad7b2c-5.jpg'
+          ]
+        },
+        alb_c78f: {
+          code: 'ألبوم سيدان كامري (c78f)',
+          urls: [
+            'https://i.ibb.co/PGQJh6dz/Gemini-Generated-Image-c78f0d4c2f80d225.jpg',
+            'https://i.ibb.co/XZdmjkkq/Gemini-Generated-Image-c78f0d4c2f80d225-1.jpg',
+            'https://i.ibb.co/Z67TpL1G/Gemini-Generated-Image-c78f0d4c2f80d225-2.jpg',
+            'https://i.ibb.co/9mz5BNQZ/Gemini-Generated-Image-c78f0d4c2f80d225-3.jpg',
+            'https://i.ibb.co/Wv3nXZrR/Gemini-Generated-Image-c78f0d4c2f80d225-4.jpg',
+            'https://i.ibb.co/27KFM7Hr/Gemini-Generated-Image-c78f0d4c2f80d225-5.jpg'
+          ]
+        },
+        alb_dfcd: {
+          code: 'ألبوم جمس يوكن VIP (dfcd)',
+          urls: [
+            'https://i.ibb.co/3yfS4Js8/Gemini-Generated-Image-dfcdf71ca67da57c.jpg',
+            'https://i.ibb.co/C393k3qZ/Gemini-Generated-Image-dfcdf71ca67da57c-1.jpg',
+            'https://i.ibb.co/xqxhCmNG/Gemini-Generated-Image-dfcdf71ca67da57c-2.jpg',
+            'https://i.ibb.co/Xx7VMVTm/Gemini-Generated-Image-dfcdf71ca67da57c-3.jpg',
+            'https://i.ibb.co/5xnRsYGX/Gemini-Generated-Image-dfcdf71ca67da57c-4.jpg',
+            'https://i.ibb.co/TMvfVjQr/Gemini-Generated-Image-dfcdf71ca67da57c-5.jpg'
+          ]
+        }
+      };
+
+      // Verified 1-to-1 Vehicle Album Mapping (All 6 Vehicles Matched by Exact Type & Name)
+      const DEFAULT_VEHICLE_ALBUMS = {
+        sedan: 'alb_c78f',
+        staria: 'alb_08b9',
+        starex: 'alb_243b',
+        gmc: 'alb_dfcd',
+        hiace: 'alb_b077',
+        coaster: 'alb_8f5a'
+      };
+
+      let vehicleAlbumMap = { ...DEFAULT_VEHICLE_ALBUMS };
+      try {
+        const savedMap = localStorage.getItem(ALBUM_MAP_KEY);
+        if (savedMap) {
+          const parsed = JSON.parse(savedMap);
+          if (parsed && typeof parsed === 'object') {
+            vehicleAlbumMap = { ...DEFAULT_VEHICLE_ALBUMS, ...parsed };
+          }
+        }
+      } catch (e) {}
+
+      const FLEET_DATA = [
+        {
+          id: 'sedan',
+          name: 'سيدان فاخرة (تويوتا كامري 2025)',
+          shortName: 'سيدان (كامري)',
+          badge: 'أفراد وأزواج',
+          paxRange: '1 – 4 أفراد',
+          seatSummary: 'صفّان (سائق + حتى 4 ركاب)',
+          maxPax: 4,
+          maxBagL: 2,
+          maxBagM: 3,
+          maxBagS: 2,
+          maxBagUnits: 4.1,
+          bagVolumeLabel: 'صندوق ~500 لتر',
+          bagShortSummary: '2 كبيرة أو 3 وسط + 2 صغيرة',
+          bagOptionLarge: '2 شنطة كبيرة (20–30 كجم) + 2 صغيرة (يد)',
+          bagOptionMedium: '3 شنط متوسطة (12–20 كجم) + 2 صغيرة (يد)',
+          desc: 'سيدان حديثة وهادئة ومريحة لتوصيل المطار والمشاوير السريعة بين المدن؛ مناسبة لـ 1–4 أفراد مع أمتعة معتدلة (يُفضّل 3 أفراد لأعلى راحة).',
+          features: ['❄️ تكييف ثنائي', '🔌 شواحن USB', '🧳 2 كبيرة أو 3 وسط', '💧 ضيافة مياه'],
+          seatBlueprint: [
+            { label: 'الصف الأمامي', seats: ['سائق', 'راكب'] },
+            { label: 'الصف الخلفي', seats: ['راكب', 'راكب', 'راكب'] }
+          ]
+        },
+        {
+          id: 'staria',
+          name: 'هيونداي ستاريا VIP (2024)',
+          shortName: 'ستاريا VIP',
+          badge: 'الأكثر طلباً للعائلات',
+          paxRange: '5 – 8 أفراد',
+          seatSummary: '3 صفوف VIP (سائق + 7–8 ركاب)',
+          maxPax: 8,
+          maxBagL: 5,
+          maxBagM: 7,
+          maxBagS: 3,
+          maxBagUnits: 9.0,
+          bagVolumeLabel: 'صندوق ~831 لتر',
+          bagShortSummary: '5 كبيرة أو 7 وسط + 3 صغيرة',
+          bagOptionLarge: '5 شنط كبيرة (20–30 كجم) + 3 صغيرة (يد)',
+          bagOptionMedium: '7 شنط متوسطة (12–20 كجم) + 3 صغيرة (يد)',
+          desc: 'أحدث فان عائلية بنوافذ بانورامية واسعة ومقاعد VIP رحبة؛ مثالية للعائلات حتى 8 ركاب مع أمتعة السفر الكاملة.',
+          features: ['🪟 نوافذ بانورامية', '❄️ تكييف مركزي', '🚪 أبواب منزلقة', '🧳 5 كبيرة أو 7 وسط'],
+          seatBlueprint: [
+            { label: 'الصف 1 (أمامي)', seats: ['سائق', 'راكب'] },
+            { label: 'الصف 2 (VIP)', seats: ['VIP ملكي', 'VIP ملكي'] },
+            { label: 'الصف 3 (خلفي)', seats: ['راكب', 'راكب', 'راكب'] }
+          ]
+        },
+        {
+          id: 'starex',
+          name: 'هيونداي ستاركس (H-1)',
+          shortName: 'ستاركس H1',
+          badge: 'عائلية عملية ومريحة',
+          paxRange: '5 – 8 أفراد',
+          seatSummary: '3 صفوف رحبة (سائق + 7–8 ركاب)',
+          maxPax: 8,
+          maxBagL: 5,
+          maxBagM: 7,
+          maxBagS: 4,
+          maxBagUnits: 9.4,
+          bagVolumeLabel: 'صندوق ~851 لتر',
+          bagShortSummary: '5 كبيرة أو 7 وسط + 4 صغيرة',
+          bagOptionLarge: '5 شنط كبيرة (20–30 كجم) + 4 صغيرة (يد)',
+          bagOptionMedium: '7 شنط متوسطة (12–20 كجم) + 4 صغيرة (يد)',
+          desc: 'فان عائلية عملية واعتمادية لمشاوير المطار ومكة والمدينة مع تكييف خلفي قوي وصندوق أمتعة مرتفع وعميق.',
+          features: ['❄️ تكييف خلفي مستقل', '🚪 بابان منزلقان', '🧳 5 كبيرة أو 7 وسط', '🛣️ ثبات عالي للسفر'],
+          seatBlueprint: [
+            { label: 'الصف 1', seats: ['سائق', 'راكب'] },
+            { label: 'الصف 2', seats: ['راكب', 'راكب', 'راكب'] },
+            { label: 'الصف 3', seats: ['راكب', 'راكب', 'راكب'] }
+          ]
+        },
+        {
+          id: 'gmc',
+          name: 'جي إم سي يوكن دينالي / XL (جمس VIP)',
+          shortName: 'جمس يوكن VIP',
+          badge: 'فئة كبار الشخصيات',
+          paxRange: '4 – 7 أفراد',
+          seatSummary: '3 صفوف جلد فاخر (سائق + 6–7 ركاب)',
+          maxPax: 7,
+          maxBagL: 5,
+          maxBagM: 6,
+          maxBagS: 3,
+          maxBagUnits: 9.0,
+          bagVolumeLabel: 'صندوق ~1,175 لتر (XL)',
+          bagShortSummary: '5 كبيرة أو 6 وسط + 3 صغيرة',
+          bagOptionLarge: '5 شنط كبيرة (20–30 كجم) + 3 صغيرة (يد)',
+          bagOptionMedium: '6 شنط متوسطة (12–20 كجم) + 4 صغيرة (يد)',
+          desc: 'قمة الفخامة والهيبة وعزل صوتي فائق لرجال الأعمال وكبار الشخصيات مع مقاعد جلد فاخرة ومساحة شنطة رحبة خلف الصف الثالث.',
+          features: ['👑 فئة VIP', '🛋️ مقاعد جلد فاخرة', '🔇 عزل صوتي فائق', '🧳 5 كبيرة أو 6 وسط'],
+          seatBlueprint: [
+            { label: 'الصف 1 (أمامي)', seats: ['سائق', 'راكب VIP'] },
+            { label: 'الصف 2 (ملكي)', seats: ['مقعد كابتن', 'مقعد كابتن'] },
+            { label: 'الصف 3 (خلفي)', seats: ['راكب', 'راكب', 'راكب'] }
+          ]
+        },
+        {
+          id: 'hiace',
+          name: 'تويوتا هايس سقف عالي (Commuter)',
+          shortName: 'تويوتا هايس',
+          badge: 'للمجموعات والعائلات الكبيرة',
+          paxRange: '8 – 13 فرد',
+          seatSummary: '5 صفوف بسقف عالي (حتى 13 راكب)',
+          maxPax: 13,
+          maxBagL: 10,
+          maxBagM: 14,
+          maxBagS: 6,
+          maxBagUnits: 18.0,
+          bagVolumeLabel: 'مساحة أمتعة خلفية + علوية',
+          bagShortSummary: '10 كبيرة أو 14 وسط + 6 صغيرة',
+          bagOptionLarge: '10 شنط كبيرة (20–30 كجم) + 6 صغيرة (يد)',
+          bagOptionMedium: '14 شنطة متوسطة (12–20 كجم) + 6 صغيرة (يد)',
+          desc: 'سقف عالٍ وممر داخلي مريح للعائلات الكبيرة وحملات العمرة (مثالية لـ 10–11 راكب بكامل الشنط، أو حتى 13 راكب بشنط معتدلة).',
+          features: ['⬆️ سقف عالي مريح', '❄️ تكييف لكل صف', '🧳 10 كبيرة أو 14 وسط', '🕌 مثالية للمزارات'],
+          seatBlueprint: [
+            { label: 'الصف 1', seats: ['سائق', 'راكب'] },
+            { label: 'الصف 2', seats: ['راكب', 'راكب', 'راكب'] },
+            { label: 'الصف 3', seats: ['راكب', 'راكب', 'راكب'] },
+            { label: 'الصف 4', seats: ['راكب', 'راكب', 'راكب'] },
+            { label: 'الصف 5', seats: ['راكب', 'راكب', 'راكب'] }
+          ]
+        },
+        {
+          id: 'coaster',
+          name: 'حافلة تويوتا كوستر VIP',
+          shortName: 'حافلة كوستر',
+          badge: 'للوفود والحملات الكبرى',
+          paxRange: '14 – 22 فرد',
+          seatSummary: '6 صفوف + ممر وسطي (حتى 22 راكب)',
+          maxPax: 22,
+          maxBagL: 15,
+          maxBagM: 20,
+          maxBagS: 15,
+          maxBagUnits: 30.0,
+          bagVolumeLabel: 'مساحة أمتعة واسعة + أرفف علوية',
+          bagShortSummary: '15 كبيرة أو 20 وسط + شنط يد',
+          bagOptionLarge: '15 شنطة كبيرة (20–30 كجم) + 15 صغيرة (يد)',
+          bagOptionMedium: '20 شنطة متوسطة (12–20 كجم) + 15 صغيرة (يد)',
+          desc: 'حافلة سياحية مكيفة بالكامل للوفود الرسمية والمعتمرين وموظفي الشركات (تتسع حتى 22 راكب، ومع الشنط الكثيرة تُفضّل لـ 17–20 راكب براحة تامة).',
+          features: ['🚌 ممر وسطي واسع', '❄️ تكييف مركزي قوي', '🧳 15 كبيرة أو 20 وسط', '🏢 للوفود والشركات'],
+          seatBlueprint: [
+            { label: 'الصفوف 1 – 5', seats: ['مقعدان يمين', 'ممر وسطي', 'مقعدان يسار'] },
+            { label: 'الصف الأخير', seats: ['4 مقاعد كاملة + مساحة شنط'] }
+          ]
+        }
+      ];
+
+      function getVehiclePhotos(v) {
+        const albumKey = vehicleAlbumMap[v.id] || DEFAULT_VEHICLE_ALBUMS[v.id];
+        const album = PHOTO_ALBUMS[albumKey] || PHOTO_ALBUMS.alb_c78f;
+        return album.urls.map((url, idx) => ({
+          key: `v${idx + 1}`,
+          pill: `📷 منظور ${idx + 1}`,
+          title: `${v.shortName} — منظور واقعي (${idx + 1} من ${album.urls.length})`,
+          sub: 'تصفّح الزوايا الخارجية والداخلية والمقاعد ومساحة الشنطة لنفس السيارة',
+          url
+        }));
+      }
+
+      // ============================================================
+      // 2. APPLICATION STATE & SAFE UTILITIES
+      // ============================================================
+      let activeTab = 'booking';
+      let activeShowroomId = 'sedan';
+      let activePhotoIdx = 0;
+      let customPhotos = {};
+
+      try {
+        const savedCustom = localStorage.getItem(CUSTOM_PHOTOS_KEY);
+        if (savedCustom) customPhotos = JSON.parse(savedCustom) || {};
+      } catch (e) {}
+
+      let tripMode = 'single';
+      let selectedFormVehicleId = 'staria';
+      let counts = { pax: 4, bagL: 2, bagM: 2, bagS: 1 };
+      let tripLegs = [];
+      let selectedAddons = new Set();
+      let uploadedTicketFiles = [];
+      let lastBookingPayload = null;
+
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+      function showToast(msg) {
+        if (!toastEl) return;
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 3000);
+      }
+
+      function formatFileSize(bytes) {
+        if (!bytes) return '0 KB';
+        if (bytes < 1024 * 1024) return `${Math.max(1, Math.round(bytes / 1024))} KB`;
+        return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+      }
+
+      function getVehicleById(id) {
+        return FLEET_DATA.find((v) => v.id === id) || FLEET_DATA[0];
+      }
+
+      function escapeAttr(str) {
+        return String(str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+      }
+
+      function getTomorrowISO() {
+        const d = new Date();
+        d.setDate(d.getDate() + 1);
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      }
+
+      function getArabicDayName(dateStr) {
+        if (!dateStr) return 'اختر التاريخ';
+        const parts = dateStr.split('-').map(Number);
+        if (parts.length !== 3) return '';
+        const d = new Date(parts[0], parts[1] - 1, parts[2]);
+        return isNaN(d.getTime()) ? '' : 'يوم ' + ARABIC_DAYS[d.getDay()];
+      }
+
+      function formatArabicTime(timeStr) {
+        if (!timeStr) return 'غير محدد';
+        const [hh, mm] = timeStr.split(':').map(Number);
+        if (isNaN(hh)) return timeStr;
+        return `${hh % 12 === 0 ? 12 : hh % 12}:${String(mm || 0).padStart(2, '0')} ${hh >= 12 ? 'مساءً' : 'صباحاً'}`;
+      }
+
+      // Safe Clipboard Copy Using document.execCommand('copy') (Works inside iFrames)
+      function copyTextSafe(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        let ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      // ============================================================
+      // 3. REAL PHOTO SHOWROOM ENGINE + VISUAL 6-ALBUM MAPPER
+      // ============================================================
+      const photoStage = document.getElementById('photoStage');
+      const mainPhotoImg = document.getElementById('mainPhotoImg');
+      const photoLoader = document.getElementById('photoLoader');
+      const lightboxModal = document.getElementById('lightboxModal');
+      const lightboxImg = document.getElementById('lightboxImg');
+
+      function getPhotoSrc(vehicleId, photoObj) {
+        const customKey = `${vehicleId}:${photoObj.key}`;
+        if (customPhotos[customKey]) return customPhotos[customKey];
+        return photoObj.url;
+      }
+
+      function getFallbackPlaceholder(title) {
+        return `https://placehold.co/1200x750/04231b/f3d56b?text=${encodeURIComponent(title)}`;
+      }
+
+      function preloadVehiclePhotos(v) {
+        getVehiclePhotos(v).forEach((p) => {
+          const im = new Image();
+          im.referrerPolicy = 'no-referrer';
+          im.src = getPhotoSrc(v.id, p);
+        });
+      }
+
+      function renderActivePhoto() {
+        const v = getVehicleById(activeShowroomId);
+        const photos = getVehiclePhotos(v);
+        activePhotoIdx = ((activePhotoIdx % photos.length) + photos.length) % photos.length;
+        const p = photos[activePhotoIdx];
+        const src = getPhotoSrc(v.id, p);
+
+        photoLoader.classList.remove('hidden-loader');
+        mainPhotoImg.style.opacity = '0.25';
+
+        mainPhotoImg.onload = () => {
+          photoLoader.classList.add('hidden-loader');
+          mainPhotoImg.style.opacity = '1';
+        };
+        mainPhotoImg.onerror = () => {
+          photoLoader.classList.add('hidden-loader');
+          mainPhotoImg.style.opacity = '1';
+          if (!mainPhotoImg.dataset.fbUsed) {
+            mainPhotoImg.dataset.fbUsed = '1';
+            mainPhotoImg.src = getFallbackPlaceholder(v.shortName);
+          }
+        };
+        delete mainPhotoImg.dataset.fbUsed;
+        mainPhotoImg.alt = p.title;
+        mainPhotoImg.src = src;
+
+        document.getElementById('photoAngleBadge').textContent = p.pill;
+        document.getElementById('photoCounterBadge').textContent = `${activePhotoIdx + 1} / ${photos.length}`;
+        document.getElementById('photoCaptionTitle').textContent = p.title;
+        document.getElementById('photoCaptionSub').textContent = p.sub;
+
+        document.querySelectorAll('#anglePillsWrap .cam-pill').forEach((btn, i) => {
+          btn.classList.toggle('active', i === activePhotoIdx);
+        });
+        document.querySelectorAll('#photoThumbsStrip .thumb-card').forEach((card, i) => {
+          card.classList.toggle('active', i === activePhotoIdx);
+        });
+
+        const hasCustom = photos.some((ph) => !!customPhotos[`${v.id}:${ph.key}`]);
+        document.getElementById('resetCustomPhotosBtn').classList.toggle('hidden', !hasCustom);
+
+        if (!lightboxModal.classList.contains('hidden')) {
+          lightboxImg.src = src;
+          document.getElementById('lightboxTitle').textContent = p.title;
+          document.getElementById('lightboxSub').textContent = p.sub;
+        }
+      }
+
+      photoStage.addEventListener('mousemove', (e) => {
+        const rect = photoStage.getBoundingClientRect();
+        const nx = (e.clientX - rect.left) / rect.width;
+        const ny = (e.clientY - rect.top) / rect.height;
+        const rx = (0.5 - ny) * 4.5;
+        const ry = (nx - 0.5) * 5.5;
+        photoStage.style.transform = `rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+        photoStage.style.setProperty('--mx', `${(nx * 100).toFixed(1)}%`);
+        photoStage.style.setProperty('--my', `${(ny * 100).toFixed(1)}%`);
+      });
+      photoStage.addEventListener('mouseleave', () => {
+        photoStage.style.transform = 'rotateX(0deg) rotateY(0deg)';
+      });
+
+      let touchStartX = 0;
+      photoStage.addEventListener('touchstart', (e) => {
+        if (e.touches.length === 1) touchStartX = e.touches[0].clientX;
+      }, { passive: true });
+      photoStage.addEventListener('touchend', (e) => {
+        if (!e.changedTouches.length) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) > 42) {
+          activePhotoIdx += dx > 0 ? -1 : 1;
+          renderActivePhoto();
+        }
+      }, { passive: true });
+
+      document.getElementById('prevPhotoBtn').addEventListener('click', (e) => {
+        e.stopPropagation();
+        activePhotoIdx -= 1;
+        renderActivePhoto();
+      });
+      document.getElementById('nextPhotoBtn').addEventListener('click', (e) => {
+        e.stopPropagation();
+        activePhotoIdx += 1;
+        renderActivePhoto();
+      });
+
+      // Lightbox
+      function openLightbox() {
+        const v = getVehicleById(activeShowroomId);
+        const photos = getVehiclePhotos(v);
+        const p = photos[activePhotoIdx];
+        lightboxImg.src = getPhotoSrc(v.id, p);
+        document.getElementById('lightboxTitle').textContent = p.title;
+        document.getElementById('lightboxSub').textContent = p.sub;
+        lightboxModal.classList.remove('hidden');
+        lightboxModal.classList.add('flex');
+      }
+      function closeLightbox() {
+        lightboxModal.classList.add('hidden');
+        lightboxModal.classList.remove('flex');
+      }
+      mainPhotoImg.addEventListener('click', openLightbox);
+      document.getElementById('openLightboxBtn').addEventListener('click', openLightbox);
+      document.getElementById('closeLightboxBtn').addEventListener('click', closeLightbox);
+      lightboxModal.addEventListener('click', (e) => { if (e.target === lightboxModal) closeLightbox(); });
+      document.getElementById('lbPrevBtn').addEventListener('click', () => { activePhotoIdx -= 1; renderActivePhoto(); });
+      document.getElementById('lbNextBtn').addEventListener('click', () => { activePhotoIdx += 1; renderActivePhoto(); });
+
+      document.addEventListener('keydown', (e) => {
+        if (activeTab !== 'fleet') return;
+        if (e.key === 'Escape' && !lightboxModal.classList.contains('hidden')) closeLightbox();
+        else if (e.key === 'ArrowLeft') { activePhotoIdx += 1; renderActivePhoto(); }
+        else if (e.key === 'ArrowRight') { activePhotoIdx -= 1; renderActivePhoto(); }
+      });
+
+      // Owner Visual 6-Album Mapper Modal
+      const albumMapperModal = document.getElementById('albumMapperModal');
+      const albumMapperGrid = document.getElementById('albumMapperGrid');
+
+      function openAlbumMapper() {
+        albumMapperGrid.innerHTML = '';
+        Object.entries(PHOTO_ALBUMS).forEach(([albKey, albData]) => {
+          // Find which vehicle currently uses this album
+          const currentVehId = Object.keys(vehicleAlbumMap).find((vid) => vehicleAlbumMap[vid] === albKey) || 'sedan';
+          const card = document.createElement('div');
+          card.className = 'rounded-2xl bg-emeraldBox border border-emeraldLine p-3 flex flex-col gap-2.5';
+          card.innerHTML = `
+            <div class="relative rounded-xl overflow-hidden aspect-[16/10] bg-emeraldBase border border-emeraldLine">
+              <img src="${albData.urls[0]}" alt="${escapeAttr(albData.code)}" referrerpolicy="no-referrer" class="w-full h-full object-cover" />
+              <span class="absolute top-2 right-2 px-2.5 py-0.5 rounded-lg bg-emeraldBase/90 border border-goldSatin/40 text-goldSatin text-[11px] font-extrabold">${albData.code}</span>
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-mintSoft mb-1">هذه صور أي سيارة؟</label>
+              <select class="luxury-input py-2 px-3 text-xs mapper-select" data-album="${albKey}">
+                ${FLEET_DATA.map((v) => `<option value="${v.id}" ${v.id === currentVehId ? 'selected' : ''}>${v.shortName}</option>`).join('')}
+              </select>
+            </div>
+          `;
+          albumMapperGrid.appendChild(card);
+        });
+        albumMapperModal.classList.remove('hidden');
+        albumMapperModal.classList.add('flex');
+      }
+
+      function closeAlbumMapper() {
+        albumMapperModal.classList.add('hidden');
+        albumMapperModal.classList.remove('flex');
+      }
+
+      function collectMapperSelection() {
+        const nextMap = { ...vehicleAlbumMap };
+        const usedVehicles = new Set();
+        let hasDup = false;
+        albumMapperGrid.querySelectorAll('.mapper-select').forEach((sel) => {
+          const vid = sel.value;
+          const alb = sel.dataset.album;
+          if (usedVehicles.has(vid)) hasDup = true;
+          usedVehicles.add(vid);
+          nextMap[vid] = alb;
+        });
+        return { nextMap, hasDup };
+      }
+
+      document.getElementById('openAlbumMapperBtn').addEventListener('click', openAlbumMapper);
+      document.getElementById('closeMapperBtn').addEventListener('click', closeAlbumMapper);
+      albumMapperModal.addEventListener('click', (e) => { if (e.target === albumMapperModal) closeAlbumMapper(); });
+
+      document.getElementById('saveAlbumMapBtn').addEventListener('click', () => {
+        const { nextMap, hasDup } = collectMapperSelection();
+        if (hasDup) {
+          showToast('⚠️ يرجى اختيار سيارة مختلفة لكل ألبوم من الألبومات الستة.');
+          return;
+        }
+        vehicleAlbumMap = nextMap;
+        try { localStorage.setItem(ALBUM_MAP_KEY, JSON.stringify(vehicleAlbumMap)); } catch (e) {}
+        selectShowroomVehicle(activeShowroomId, 0);
+        updateCapacityUI();
+        closeAlbumMapper();
+        showToast('تم حفظ وتطبيق ترتيب السيارات الست بنجاح ✓');
+      });
+
+      document.getElementById('copyAlbumMapBtn').addEventListener('click', () => {
+        const { nextMap } = collectMapperSelection();
+        const summary = FLEET_DATA.map((v) => `${v.shortName}: ${nextMap[v.id]}`).join(' | ');
+        const ok = copyTextSafe(summary);
+        showToast(ok ? 'تم نسخ كود الترتيب — الصقه لي هنا وسأثبته نهائياً في الكود ✓' : summary);
+      });
+
+      // Owner Custom Single-Angle Upload
+      document.getElementById('ownerPhotoInput').addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const img = new Image();
+          img.onload = () => {
+            const maxW = 1200;
+            const scale = Math.min(1, maxW / img.width);
+            const c = document.createElement('canvas');
+            c.width = Math.round(img.width * scale);
+            c.height = Math.round(img.height * scale);
+            c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+            const dataUrl = c.toDataURL('image/jpeg', 0.85);
+            const v = getVehicleById(activeShowroomId);
+            const photos = getVehiclePhotos(v);
+            const p = photos[activePhotoIdx];
+            customPhotos[`${v.id}:${p.key}`] = dataUrl;
+            try { localStorage.setItem(CUSTOM_PHOTOS_KEY, JSON.stringify(customPhotos)); } catch (err) {}
+            selectShowroomVehicle(activeShowroomId, activePhotoIdx);
+            updateCapacityUI();
+            showToast('تم حفظ الصورة الجديدة لهذه الزاوية ✓');
+          };
+          img.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+        e.target.value = '';
+      });
+
+      document.getElementById('resetCustomPhotosBtn').addEventListener('click', () => {
+        const v = getVehicleById(activeShowroomId);
+        getVehiclePhotos(v).forEach((p) => { delete customPhotos[`${v.id}:${p.key}`]; });
+        try { localStorage.setItem(CUSTOM_PHOTOS_KEY, JSON.stringify(customPhotos)); } catch (err) {}
+        selectShowroomVehicle(activeShowroomId, activePhotoIdx);
+        updateCapacityUI();
+        showToast('تمت استعادة الصور الأصلية ✓');
+      });
+
+      // ============================================================
+      // 4. CLEAN 3-TAB NAVIGATION & SHOWROOM UI SYNC
+      // ============================================================
+      function switchTab(tabName) {
+        activeTab = tabName;
+        document.querySelectorAll('.main-nav-tab').forEach((btn) => {
+          btn.classList.toggle('active', btn.dataset.tab === tabName);
+        });
+        document.querySelectorAll('.tab-view').forEach((sec) => {
+          sec.classList.toggle('active', sec.id === `view-${tabName}`);
+        });
+        if (tabName === 'fleet') {
+          preloadVehiclePhotos(getVehicleById(activeShowroomId));
+        }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      document.querySelectorAll('.main-nav-tab').forEach((btn) => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+      document.querySelectorAll('[data-jump]').forEach((btn) => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.jump));
+      });
+      document.getElementById('dismissGuideBtn').addEventListener('click', () => {
+        document.getElementById('quickGuideBar').classList.add('hidden');
+      });
+
+      // Help Modal
+      const helpModal = document.getElementById('helpModal');
+      function openHelp() { helpModal.classList.remove('hidden'); helpModal.classList.add('flex'); }
+      function closeHelp() { helpModal.classList.add('hidden'); helpModal.classList.remove('flex'); }
+      document.getElementById('openHelpBtn').addEventListener('click', openHelp);
+      document.getElementById('closeHelpBtn').addEventListener('click', closeHelp);
+      document.getElementById('helpGotItBtn').addEventListener('click', closeHelp);
+      helpModal.addEventListener('click', (e) => { if (e.target === helpModal) closeHelp(); });
+
+      function renderFleetTabs() {
+        const wrap = document.getElementById('fleetTabs');
+        wrap.innerHTML = '';
+        FLEET_DATA.forEach((v) => {
+          const firstPhoto = getVehiclePhotos(v)[0];
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `select-card rounded-2xl p-2.5 text-right flex items-center gap-2.5 ${v.id === activeShowroomId ? 'active' : ''}`;
+          btn.innerHTML = `
+            <img src="${getPhotoSrc(v.id, firstPhoto)}" alt="${escapeAttr(v.shortName)}" referrerpolicy="no-referrer"
+                 class="w-11 h-9 rounded-lg object-cover border border-emeraldLine shrink-0 bg-emeraldBase"
+                 onerror="this.style.display='none'" />
+            <div class="min-w-0">
+              <div class="text-xs sm:text-sm font-black text-ivorySoft truncate">${v.shortName}</div>
+              <div class="text-[11px] text-goldSatin font-bold mt-0.5">${v.paxRange}</div>
+            </div>
+          `;
+          btn.addEventListener('click', () => selectShowroomVehicle(v.id, 0));
+          wrap.appendChild(btn);
+        });
+      }
+
+      function selectShowroomVehicle(id, keepPhotoIdx) {
+        activeShowroomId = id;
+        activePhotoIdx = typeof keepPhotoIdx === 'number' ? keepPhotoIdx : 0;
+        const v = getVehicleById(id);
+        const photos = getVehiclePhotos(v);
+        renderFleetTabs();
+        preloadVehiclePhotos(v);
+
+        const pillsWrap = document.getElementById('anglePillsWrap');
+        pillsWrap.innerHTML = '';
+        photos.forEach((p, idx) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = `cam-pill rounded-2xl py-2.5 px-2 text-xs font-extrabold ${idx === activePhotoIdx ? 'active' : ''}`;
+          b.textContent = p.pill;
+          b.addEventListener('click', () => {
+            activePhotoIdx = idx;
+            renderActivePhoto();
+          });
+          pillsWrap.appendChild(b);
+        });
+
+        const thumbsWrap = document.getElementById('photoThumbsStrip');
+        thumbsWrap.innerHTML = '';
+        photos.forEach((p, idx) => {
+          const card = document.createElement('button');
+          card.type = 'button';
+          card.className = `thumb-card ${idx === activePhotoIdx ? 'active' : ''}`;
+          card.innerHTML = `
+            <img src="${getPhotoSrc(v.id, p)}" alt="${escapeAttr(p.pill)}" referrerpolicy="no-referrer"
+                 onerror="this.src='${getFallbackPlaceholder(p.pill)}'" />
+            <div class="absolute inset-x-0 bottom-0 px-1 py-1 bg-gradient-to-t from-black/85 to-transparent text-[10px] font-extrabold text-amber-100 truncate text-center">${p.pill}</div>
+          `;
+          card.addEventListener('click', () => {
+            activePhotoIdx = idx;
+            renderActivePhoto();
+          });
+          thumbsWrap.appendChild(card);
+        });
+
+        document.getElementById('specBadge').textContent = v.badge;
+        document.getElementById('specTitle').textContent = v.name;
+        document.getElementById('specDesc').textContent = v.desc;
+        document.getElementById('specPax').textContent = v.paxRange;
+        document.getElementById('specSeats').textContent = v.seatSummary;
+        document.getElementById('specRowsCount').textContent = `${v.seatBlueprint.length} صفوف`;
+
+        document.getElementById('seatMapBlueprint').innerHTML = v.seatBlueprint.map((row) => `
+          <div class="flex items-center justify-between gap-2 rounded-xl bg-emeraldInput border border-emeraldLine/80 px-2.5 py-1.5">
+            <span class="text-[11px] font-bold text-mintSoft shrink-0">${row.label}</span>
+            <div class="flex flex-wrap justify-end gap-1">
+              ${row.seats.map((s) => `<span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold ${s.includes('VIP') || s.includes('كابتن') ? 'bg-goldSatin/20 text-goldSatin border border-goldSatin/40' : (s === 'سائق' ? 'bg-emeraldLine/60 text-mintSoft' : 'bg-emeraldBox text-ivorySoft border border-emeraldLine')}">${s}</span>`).join('')}
+            </div>
+          </div>
+        `).join('');
+
+        document.getElementById('specBagVol').textContent = v.bagVolumeLabel;
+        document.getElementById('specBagsGrid').innerHTML = `
+          <div class="rounded-xl bg-emeraldInput px-3 py-2.5 border border-emeraldLine flex items-start gap-2">
+            <span class="px-2 py-0.5 rounded-md bg-goldSatin/20 text-goldSatin text-[10px] font-black shrink-0 mt-0.5">إمّا</span>
+            <div class="text-xs font-extrabold text-ivorySoft leading-snug">${v.bagOptionLarge}</div>
+          </div>
+          <div class="rounded-xl bg-emeraldInput px-3 py-2.5 border border-emeraldLine flex items-start gap-2">
+            <span class="px-2 py-0.5 rounded-md bg-emeraldMid/50 text-emerald-200 border border-emerald-400/30 text-[10px] font-black shrink-0 mt-0.5">أو</span>
+            <div class="text-xs font-extrabold text-ivorySoft leading-snug">${v.bagOptionMedium}</div>
+          </div>
+          <div class="text-[10.5px] text-mintSoft/75 font-semibold px-1 pt-0.5">
+            * السعة تقريبية وتعتمد على مقاسات الشنط الفعلية وترتيبها داخل الصندوق.
+          </div>
+        `;
+
+        document.getElementById('specFeatures').innerHTML = v.features.map((f) =>
+          `<span class="px-2.5 py-1 rounded-lg bg-emeraldBox border border-emeraldLine text-[11px] font-bold text-ivorySoft">${f}</span>`
+        ).join('');
+
+        renderActivePhoto();
+      }
+
+      document.getElementById('bookSelectedCarBtn').addEventListener('click', () => {
+        selectedFormVehicleId = activeShowroomId;
+        updateCapacityUI();
+        saveDraft();
+        switchTab('booking');
+        showToast(`تم اختيار «${getVehicleById(activeShowroomId).shortName}» في نموذج الحجز ✓`);
+      });
+
+      // ============================================================
+      // 5. BOOKING FORM LOGIC, STEP INDICATORS & DRAFT PERSISTENCE
+      // ============================================================
+      function createDefaultLeg() {
+        return { from: '', to: '', date: getTomorrowISO(), time: '20:00' };
+      }
+
+      function saveDraft() {
+        try {
+          const payload = {
+            tripMode,
+            selectedFormVehicleId,
+            counts,
+            tripLegs,
+            addons: Array.from(selectedAddons),
+            custName: document.getElementById('custName').value,
+            custPhone: document.getElementById('custPhone').value,
+            passengerNames: document.getElementById('passengerNames').value,
+            visaType: document.getElementById('visaType').value,
+            custNotes: document.getElementById('custNotes').value
+          };
+          localStorage.setItem(DRAFT_KEY, JSON.stringify(payload));
+        } catch (e) {}
+      }
+
+      function restoreDraft() {
+        try {
+          const raw = localStorage.getItem(DRAFT_KEY);
+          if (!raw) return false;
+          const d = JSON.parse(raw);
+          if (d.tripMode === 'single' || d.tripMode === 'multi') tripMode = d.tripMode;
+          if (d.selectedFormVehicleId) selectedFormVehicleId = d.selectedFormVehicleId;
+          if (d.counts && typeof d.counts.pax === 'number') counts = { ...counts, ...d.counts };
+          if (Array.isArray(d.tripLegs) && d.tripLegs.length) tripLegs = d.tripLegs;
+          if (Array.isArray(d.addons)) selectedAddons = new Set(d.addons);
+          if (typeof d.custName === 'string') document.getElementById('custName').value = d.custName;
+          if (typeof d.custPhone === 'string') document.getElementById('custPhone').value = d.custPhone;
+          if (typeof d.passengerNames === 'string') document.getElementById('passengerNames').value = d.passengerNames;
+          if (typeof d.visaType === 'string') document.getElementById('visaType').value = d.visaType;
+          if (typeof d.custNotes === 'string') document.getElementById('custNotes').value = d.custNotes;
+          return true;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      function updateCompletionAndSummary() {
+        const allLegsRouteOk = tripLegs.length > 0 && tripLegs.every((l) => l.from.trim() && l.to.trim());
+        const allLegsTimeOk = tripLegs.length > 0 && tripLegs.every((l) => l.date && l.time);
+        const step1Done = allLegsRouteOk && allLegsTimeOk;
+        const step2Done = counts.pax >= 1;
+        const step3Done = document.getElementById('custName').value.trim().length >= 2;
+        const step4Done = Boolean(document.getElementById('visaType').value);
+        const step5Done = Boolean(selectedFormVehicleId);
+
+        let score = 1; // Vehicle & passenger defaults ready
+        const totalChecks = 5;
+        if (allLegsRouteOk && allLegsTimeOk) score++;
+        if (step3Done) score++;
+        if (step4Done) score++;
+        if (
+          document.getElementById('passengerNames').value.trim().length > 0 ||
+          document.getElementById('custPhone').value.trim().length > 0 ||
+          uploadedTicketFiles.length > 0
+        ) {
+          score++;
+        }
+
+        const pct = Math.round((score / totalChecks) * 100);
+        const barEl = document.getElementById('completionBar');
+        const badgeEl = document.getElementById('completionBadge');
+        if (barEl) barEl.style.width = `${pct}%`;
+        if (badgeEl) badgeEl.textContent = pct === 100 ? 'جاهز للإرسال 100% ✓' : `اكتمال البيانات: ${pct}%`;
+
+        [step1Done, step2Done, step3Done, step4Done, step5Done].forEach((done, idx) => {
+          const ind = document.getElementById(`stepInd${idx + 1}`);
+          if (ind) ind.classList.toggle('done', done);
+        });
+
+        const curVeh = getVehicleById(selectedFormVehicleId);
+        const totalBags = counts.bagL + counts.bagM + counts.bagS;
+        const sumVeh = document.getElementById('liveSumVehicle');
+        const sumPax = document.getElementById('liveSumPax');
+        const sumTrips = document.getElementById('liveSumTrips');
+        if (sumVeh) sumVeh.textContent = `🚘 ${curVeh.shortName}`;
+        if (sumPax) sumPax.textContent = `👥 ${counts.pax} أفراد • 🧳 ${totalBags} شنط`;
+        if (sumTrips) sumTrips.textContent = tripMode === 'multi' ? `🗺️ ${tripLegs.length} مشاوير` : '📍 مشوار واحد';
+      }
+
+      function renderTripLegs() {
+        const wrap = document.getElementById('tripLegsContainer');
+        wrap.innerHTML = '';
+
+        tripLegs.forEach((leg, idx) => {
+          const card = document.createElement('div');
+          card.className = 'rounded-2xl bg-emeraldBox border border-emeraldLine p-4 sm:p-5 flex flex-col gap-4';
+          card.innerHTML = `
+            <div class="flex items-center justify-between border-b border-emeraldLine/80 pb-2.5">
+              <span class="text-sm font-black text-goldSatin">${tripMode === 'multi' ? `📌 المشوار رقم (${idx + 1})` : '📍 بيانات المسار والوقت'}</span>
+              ${tripMode === 'multi' && tripLegs.length > 1 ? `<button type="button" class="remove-leg-btn px-2.5 py-1 rounded-lg bg-red-950/70 border border-red-400/40 text-xs font-bold text-red-200 hover:bg-red-900/80 cursor-pointer" data-idx="${idx}">✕ حذف المشوار</button>` : ''}
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-emeraldCard rounded-2xl border border-emeraldLine/80 p-3.5">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <label class="text-xs sm:text-sm font-black neon-q-title">📍 نقطة الانطلاق (من أين؟)</label>
+                  <span class="badge-req">مطلوب</span>
+                </div>
+                <input type="text" class="luxury-input leg-from" data-idx="${idx}" value="${escapeAttr(leg.from)}" placeholder="مثال: مطار الملك عبدالعزيز بجدة — صالة 1" />
+              </div>
+
+              <div class="bg-emeraldCard rounded-2xl border border-emeraldLine/80 p-3.5">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <label class="text-xs sm:text-sm font-black neon-q-title">🏁 نقطة الوصول (إلى أين؟)</label>
+                  <span class="badge-req">مطلوب</span>
+                </div>
+                <input type="text" class="luxury-input leg-to" data-idx="${idx}" value="${escapeAttr(leg.to)}" placeholder="مثال: مكة المكرمة — فندق أبراج الساعة" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+              <div class="bg-emeraldCard rounded-2xl border border-emeraldLine/80 p-3.5">
+                <div class="flex items-center justify-between gap-1 mb-2">
+                  <label class="text-xs sm:text-sm font-black neon-q-title">📅 التاريخ</label>
+                  <span class="badge-req">مطلوب</span>
+                </div>
+                <input type="date" class="luxury-input leg-date" data-idx="${idx}" value="${escapeAttr(leg.date)}" />
+              </div>
+
+              <div class="bg-emeraldCard rounded-2xl border border-emeraldLine/80 p-3.5">
+                <div class="flex items-center justify-between gap-1 mb-2">
+                  <span class="text-xs sm:text-sm font-black neon-q-title">📆 اليوم</span>
+                  <span class="badge-opt">تلقائي</span>
+                </div>
+                <div class="luxury-input bg-emeraldBox border-emeraldLine text-goldSatin font-extrabold leg-day-label" data-idx="${idx}">${getArabicDayName(leg.date)}</div>
+              </div>
+
+              <div class="bg-emeraldCard rounded-2xl border border-emeraldLine/80 p-3.5">
+                <div class="flex items-center justify-between gap-1 mb-2">
+                  <label class="text-xs sm:text-sm font-black neon-q-title">⏰ الساعة</label>
+                  <span class="badge-req">مطلوب</span>
+                </div>
+                <input type="time" class="luxury-input leg-time" data-idx="${idx}" value="${escapeAttr(leg.time)}" />
+              </div>
+            </div>
+          `;
+          wrap.appendChild(card);
+        });
+
+        wrap.querySelectorAll('.leg-from').forEach((el) => el.addEventListener('input', (e) => {
+          e.target.classList.remove('input-error');
+          tripLegs[Number(e.target.dataset.idx)].from = e.target.value;
+          updateCompletionAndSummary();
+          saveDraft();
+        }));
+        wrap.querySelectorAll('.leg-to').forEach((el) => el.addEventListener('input', (e) => {
+          e.target.classList.remove('input-error');
+          tripLegs[Number(e.target.dataset.idx)].to = e.target.value;
+          updateCompletionAndSummary();
+          saveDraft();
+        }));
+        wrap.querySelectorAll('.leg-date').forEach((el) => el.addEventListener('input', (e) => {
+          e.target.classList.remove('input-error');
+          const i = Number(e.target.dataset.idx);
+          tripLegs[i].date = e.target.value;
+          const lbl = wrap.querySelector(`.leg-day-label[data-idx="${i}"]`);
+          if (lbl) lbl.textContent = getArabicDayName(e.target.value);
+          updateCompletionAndSummary();
+          saveDraft();
+        }));
+        wrap.querySelectorAll('.leg-time').forEach((el) => el.addEventListener('input', (e) => {
+          e.target.classList.remove('input-error');
+          tripLegs[Number(e.target.dataset.idx)].time = e.target.value;
+          updateCompletionAndSummary();
+          saveDraft();
+        }));
+        wrap.querySelectorAll('.remove-leg-btn').forEach((btn) => btn.addEventListener('click', (e) => {
+          tripLegs.splice(Number(e.target.dataset.idx), 1);
+          renderTripLegs();
+          updateCompletionAndSummary();
+          saveDraft();
+        }));
+      }
+
+      function recommendVehicleId() {
+        const p = counts.pax;
+        const bagUnits = counts.bagL * 1.5 + counts.bagM * 1.0 + counts.bagS * 0.45;
+        if (p > 13 || bagUnits > 18.0 || counts.bagL > 10) return 'coaster';
+        if (p > 8 || bagUnits > 9.4 || counts.bagL > 5) return 'hiace';
+        if (p > 4 || bagUnits > 4.1 || counts.bagL > 2) return 'staria';
+        return 'sedan';
+      }
+
+      function updateCapacityUI() {
+        document.getElementById('valPax').textContent = counts.pax;
+        document.getElementById('valBagL').textContent = counts.bagL;
+        document.getElementById('valBagM').textContent = counts.bagM;
+        document.getElementById('valBagS').textContent = counts.bagS;
+        const totalBags = counts.bagL + counts.bagM + counts.bagS;
+        document.getElementById('totalBagsBadge').textContent = `الإجمالي: ${totalBags} شنط`;
+
+        const recId = recommendVehicleId();
+        const recVeh = getVehicleById(recId);
+        const curVeh = getVehicleById(selectedFormVehicleId);
+        const bagUnits = counts.bagL * 1.5 + counts.bagM * 1.0 + counts.bagS * 0.45;
+        const isTooSmall = counts.pax > curVeh.maxPax || bagUnits > curVeh.maxBagUnits || counts.bagL > curVeh.maxBagL;
+
+        document.getElementById('smartRecText').innerHTML = isTooSmall
+          ? `⚠️ «${curVeh.shortName}» قد تكون صغيرة على العدد/الشنط — نرشّح لك <strong class="text-goldSatin">${recVeh.name}</strong>`
+          : `الترشيح الذكي الأنسب لعددكم وشنطكم: <strong class="text-goldSatin">${recVeh.name}</strong>`;
+
+        const wrap = document.getElementById('formVehicleCards');
+        wrap.innerHTML = '';
+        FLEET_DATA.forEach((v) => {
+          const isSel = v.id === selectedFormVehicleId;
+          const isRec = v.id === recId;
+          const firstPhoto = getVehiclePhotos(v)[0];
+          const card = document.createElement('div');
+          card.className = `select-card rounded-2xl p-3.5 text-right relative flex flex-col justify-between gap-2.5 ${isSel ? 'active' : ''}`;
+          card.innerHTML = `
+            ${isRec ? `<span class="absolute -top-2.5 left-3 px-2.5 py-0.5 rounded-full bg-goldSatin text-emeraldBase text-[10px] font-black shadow">الأنسب لكم ★</span>` : ''}
+            <div class="flex items-center justify-between gap-2.5">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <img src="${getPhotoSrc(v.id, firstPhoto)}" alt="${escapeAttr(v.shortName)}" referrerpolicy="no-referrer"
+                     class="w-16 h-11 rounded-xl object-cover border border-emeraldLine shrink-0 bg-emeraldBase"
+                     onerror="this.style.display='none'" />
+                <div class="min-w-0">
+                  <div class="text-xs sm:text-sm font-black text-ivorySoft truncate">${v.shortName}</div>
+                  <div class="text-[11px] text-mintSoft font-bold mt-0.5">👥 ${v.paxRange} • 🧳 ${v.bagShortSummary}</div>
+                </div>
+              </div>
+              <span class="w-6 h-6 rounded-full border-2 flex items-center justify-center text-xs font-black shrink-0 ${isSel ? 'bg-goldSatin border-goldSatin text-emeraldBase' : 'border-emeraldLine text-transparent'}">✓</span>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-emeraldLine/60">
+              <span class="text-[11px] text-mintSoft font-semibold">${v.seatSummary}</span>
+              <button type="button" class="preview-3d-inline text-[11px] font-extrabold text-goldSatin hover:underline cursor-pointer" data-vid="${v.id}">6 صور واقعية 📷</button>
+            </div>
+          `;
+          card.addEventListener('click', (e) => {
+            if (e.target.closest('.preview-3d-inline')) return;
+            selectedFormVehicleId = v.id;
+            updateCapacityUI();
+            saveDraft();
+          });
+          wrap.appendChild(card);
+        });
+
+        wrap.querySelectorAll('.preview-3d-inline').forEach((btn) => {
+          btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            selectShowroomVehicle(btn.dataset.vid, 0);
+            switchTab('fleet');
+          });
+        });
+
+        updateCompletionAndSummary();
+      }
+
+      // Single vs Multi Trip Mode Switching
+      const modeSingleBtn = document.getElementById('modeSingleBtn');
+      const modeMultiBtn = document.getElementById('modeMultiBtn');
+      const addTripLegBtn = document.getElementById('addTripLegBtn');
+
+      function setTripMode(mode, skipSave) {
+        tripMode = mode;
+        modeSingleBtn.classList.toggle('active', mode === 'single');
+        modeMultiBtn.classList.toggle('active', mode === 'multi');
+        addTripLegBtn.classList.toggle('hidden', mode !== 'multi');
+        if (mode === 'single' && tripLegs.length > 1) tripLegs = [tripLegs[0]];
+        else if (mode === 'multi' && tripLegs.length < 2) tripLegs.push(createDefaultLeg());
+        renderTripLegs();
+        updateCompletionAndSummary();
+        if (!skipSave) saveDraft();
+      }
+
+      modeSingleBtn.addEventListener('click', () => setTripMode('single'));
+      modeMultiBtn.addEventListener('click', () => setTripMode('multi'));
+      addTripLegBtn.addEventListener('click', () => {
+        if (tripLegs.length >= 6) return showToast('الحد الأقصى 6 مشاوير في الطلب الواحد.');
+        tripLegs.push(createDefaultLeg());
+        renderTripLegs();
+        updateCompletionAndSummary();
+        saveDraft();
+      });
+
+      document.querySelectorAll('.quick-route').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (!tripLegs.length) tripLegs.push(createDefaultLeg());
+          tripLegs[0].from = btn.dataset.from;
+          tripLegs[0].to = btn.dataset.to;
+          renderTripLegs();
+          updateCompletionAndSummary();
+          saveDraft();
+          showToast('تم تعبئة المسار بنجاح ✓');
+        });
+      });
+
+      document.querySelectorAll('.stepper-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.step;
+          const dir = Number(btn.dataset.dir);
+          const minVal = key === 'pax' ? 1 : 0;
+          counts[key] = Math.max(minVal, Math.min(25, counts[key] + dir));
+          updateCapacityUI();
+          saveDraft();
+        });
+      });
+
+      document.getElementById('applySmartRecBtn').addEventListener('click', () => {
+        selectedFormVehicleId = recommendVehicleId();
+        updateCapacityUI();
+        saveDraft();
+        showToast(`تم اعتماد «${getVehicleById(selectedFormVehicleId).shortName}» ✓`);
+      });
+
+      document.getElementById('previewRecInFleetBtn').addEventListener('click', () => {
+        selectShowroomVehicle(recommendVehicleId(), 0);
+        switchTab('fleet');
+      });
+
+      function renderAddonChips() {
+        document.querySelectorAll('#addonChipsWrap .addon-chip').forEach((chip) => {
+          chip.classList.toggle('active', selectedAddons.has(chip.dataset.addon));
+        });
+      }
+
+      document.querySelectorAll('#addonChipsWrap .addon-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const val = chip.dataset.addon;
+          if (selectedAddons.has(val)) selectedAddons.delete(val);
+          else selectedAddons.add(val);
+          renderAddonChips();
+          saveDraft();
+        });
+      });
+
+      ['custName', 'custPhone', 'passengerNames', 'visaType', 'custNotes'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        const syncField = () => {
+          el.classList.remove('input-error');
+          updateCompletionAndSummary();
+          saveDraft();
+        };
+        el.addEventListener('input', syncField);
+        el.addEventListener('change', syncField);
+      });
+
+      // Ticket PDF / Images Upload & Preview List Management
+      const ticketFilesInput = document.getElementById('ticketFilesInput');
+      const ticketFilesList = document.getElementById('ticketFilesList');
+      const ticketDropZone = document.getElementById('ticketDropZone');
+
+      function renderTicketFilesList() {
+        if (!uploadedTicketFiles.length) {
+          ticketFilesList.innerHTML = '';
+          ticketFilesList.classList.add('hidden');
+          ticketFilesList.classList.remove('flex');
+          updateCompletionAndSummary();
+          return;
+        }
+        ticketFilesList.classList.remove('hidden');
+        ticketFilesList.classList.add('flex');
+        ticketFilesList.innerHTML = '';
+        uploadedTicketFiles.forEach((file, idx) => {
+          const isPdf = file.type === 'application/pdf' || /\.pdf$/i.test(file.name);
+          const row = document.createElement('div');
+          row.className = 'flex items-center justify-between gap-2 rounded-xl bg-emeraldInput border border-emeraldLine px-3 py-2 text-xs';
+          row.innerHTML = `
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="px-2 py-0.5 rounded-md font-extrabold shrink-0 ${isPdf ? 'bg-red-950/80 text-red-200 border border-red-400/35' : 'bg-goldSatin/15 text-goldSatin border border-goldSatin/35'}">${isPdf ? '📄 PDF' : '🖼️ صورة'}</span>
+              <span class="font-bold text-ivorySoft truncate" title="${escapeAttr(file.name)}">${escapeAttr(file.name)}</span>
+              <span class="text-mintSoft/75 shrink-0">(${formatFileSize(file.size)})</span>
+            </div>
+            <button type="button" class="remove-ticket-btn text-red-300 hover:text-red-200 font-black px-1.5 cursor-pointer shrink-0" data-idx="${idx}" aria-label="حذف الملف">✕</button>
+          `;
+          ticketFilesList.appendChild(row);
+        });
+        ticketFilesList.querySelectorAll('.remove-ticket-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            uploadedTicketFiles.splice(Number(btn.dataset.idx), 1);
+            renderTicketFilesList();
+          });
+        });
+        updateCompletionAndSummary();
+      }
+
+      function addTicketFiles(fileList) {
+        const incoming = Array.from(fileList || []);
+        let added = 0;
+        incoming.forEach((f) => {
+          const validType = f.type === 'application/pdf' || f.type.startsWith('image/') || /\.(pdf|png|jpe?g|webp|heic)$/i.test(f.name);
+          if (!validType) return;
+          if (uploadedTicketFiles.length >= 10) return;
+          const dup = uploadedTicketFiles.some((ex) => ex.name === f.name && ex.size === f.size);
+          if (!dup) {
+            uploadedTicketFiles.push(f);
+            added++;
+          }
+        });
+        if (added > 0) {
+          renderTicketFilesList();
+          showToast(`تم إرفاق ${added} ${added === 1 ? 'ملف تذكرة' : 'ملفات تذاكر'} بنجاح ✓`);
+        } else if (incoming.length > 0) {
+          showToast('يرجى اختيار ملفات PDF أو صور تذاكر فقط (حد أقصى 10 ملفات).');
+        }
+      }
+
+      ticketFilesInput.addEventListener('change', (e) => {
+        addTicketFiles(e.target.files);
+        e.target.value = '';
+      });
+      ticketDropZone.addEventListener('dragover', (e) => {
+        e.preventDefault();
+        ticketDropZone.classList.add('border-goldSatin', 'bg-[#06221a]');
+      });
+      ticketDropZone.addEventListener('dragleave', () => {
+        ticketDropZone.classList.remove('border-goldSatin', 'bg-[#06221a]');
+      });
+      ticketDropZone.addEventListener('drop', (e) => {
+        e.preventDefault();
+        ticketDropZone.classList.remove('border-goldSatin', 'bg-[#06221a]');
+        if (e.dataTransfer && e.dataTransfer.files) addTicketFiles(e.dataTransfer.files);
+      });
+
+      document.getElementById('resetFormBtn').addEventListener('click', () => {
+        try { localStorage.removeItem(DRAFT_KEY); } catch (e) {}
+        tripMode = 'single';
+        selectedFormVehicleId = 'staria';
+        counts = { pax: 4, bagL: 2, bagM: 2, bagS: 1 };
+        tripLegs = [createDefaultLeg()];
+        selectedAddons.clear();
+        uploadedTicketFiles = [];
+        ticketFilesInput.value = '';
+        ['custName', 'custPhone', 'passengerNames', 'visaType', 'custNotes'].forEach((id) => {
+          const el = document.getElementById(id);
+          el.value = '';
+          el.classList.remove('input-error');
+        });
+        document.getElementById('formErrorBox').classList.add('hidden');
+        renderTicketFilesList();
+        renderAddonChips();
+        setTripMode('single', true);
+        updateCapacityUI();
+        showToast('تم تفريغ النموذج لبدء حجز جديد ✓');
+      });
+
+      // ============================================================
+      // 6. WHATSAPP MESSAGE & LUXURY BOOKING VOUCHER GENERATOR
+      // ============================================================
+      function buildBookingPayload() {
+        const name = document.getElementById('custName').value.trim();
+        const phone = document.getElementById('custPhone').value.trim();
+        const passengers = document.getElementById('passengerNames').value.trim();
+        const visa = document.getElementById('visaType').value;
+        const ticketFiles = uploadedTicketFiles.slice();
+        const ticketFileNames = ticketFiles.map((f) => f.name);
+        const notes = document.getElementById('custNotes').value.trim();
+        const addons = Array.from(selectedAddons);
+        const vehicle = getVehicleById(selectedFormVehicleId);
+        const refCode = 'MLK-' + String(Math.floor(1000 + Math.random() * 9000));
+
+        const lines = [
+          `✨ *طلب حجز جديد — المالكي للتوصيل الراقي* ✨`,
+          `🔖 رقم الطلب: *${refCode}* (خصم 10% مفعّل)`,
+          `━━━━━━━━━━━━━━━━━━`,
+          `👤 *صاحب الحجز:* ${name}`
+        ];
+        if (phone) lines.push(`📱 *الجوال:* ${phone}`);
+        if (passengers) lines.push(`🧾 *أسماء المسافرين:* ${passengers}`);
+        lines.push(`🚘 *السيارة المطلوبة:* ${vehicle.name}`);
+        lines.push(`🛣️ *نوع الحجز:* ${tripMode === 'multi' ? `عدة مشاوير (${tripLegs.length})` : 'مشوار واحد'}`);
+        lines.push(`━━━━━━━━━━━━━━━━━━`);
+
+        tripLegs.forEach((leg, i) => {
+          const day = getArabicDayName(leg.date);
+          const tm = formatArabicTime(leg.time);
+          if (tripMode === 'multi') lines.push(`📌 *المشوار (${i + 1}):*`);
+          lines.push(`📍 *من:* ${leg.from.trim()}`);
+          lines.push(`🏁 *إلى:* ${leg.to.trim()}`);
+          lines.push(`📅 *اليوم والتاريخ:* ${day} — ${leg.date}`);
+          lines.push(`⏰ *الساعة:* ${tm}`);
+          if (tripMode === 'multi' && i < tripLegs.length - 1) lines.push(`┄┄┄┄┄┄┄┄┄┄┄┄`);
+        });
+
+        lines.push(`━━━━━━━━━━━━━━━━━━`);
+        lines.push(`👥 *عدد الأفراد:* ${counts.pax} أفراد`);
+        lines.push(`🧳 *الشنط:* ${counts.bagL} كبيرة (20-30كجم) | ${counts.bagM} متوسطة (12-20كجم) | ${counts.bagS} صغيرة (5-10كجم)`);
+        if (visa) lines.push(`🛂 *نوع التأشيرة:* ${visa}`);
+        if (ticketFileNames.length) lines.push(`🎫 *ملفات / صور التذاكر المرفقة:* ${ticketFileNames.length} ملف (${ticketFileNames.join('، ')})`);
+        if (addons.length) lines.push(`⭐ *خدمات إضافية:* ${addons.join(' • ')}`);
+        if (notes) lines.push(`📝 *ملاحظات:* ${notes}`);
+        lines.push(`━━━━━━━━━━━━━━━━━━`);
+        lines.push(`بانتظار تأكيد الحجز، شكراً لكم 🌿`);
+
+        return {
+          refCode, name, phone, passengers, vehicle, tripMode, addons,
+          legs: tripLegs.map((l) => ({ ...l, dayName: getArabicDayName(l.date), timeAr: formatArabicTime(l.time) })),
+          counts: { ...counts }, visa, ticketFiles, ticketFileNames, notes,
+          whatsappText: lines.join('\n')
+        };
+      }
+
+      function drawBookingVoucher(payload) {
+        const cv = document.getElementById('voucherCanvas');
+        const ctx = cv.getContext('2d');
+        const W = 1200;
+        const PAD = 54;
+        const INNER_W = W - PAD * 2;
+
+        // Rounded rectangle drawing helper for crisp luxury card layout
+        function rRect(x, y, w, h, r) {
+          const rad = Math.min(r, w / 2, h / 2);
+          ctx.beginPath();
+          ctx.moveTo(x + rad, y);
+          ctx.arcTo(x + w, y, x + w, y + h, rad);
+          ctx.arcTo(x + w, y + h, x, y + h, rad);
+          ctx.arcTo(x, y + h, x, y, rad);
+          ctx.arcTo(x, y, x + w, y, rad);
+          ctx.closePath();
+        }
+
+        // Arabic RTL word-wrapper so no text is ever clipped or squished
+        function wrapRtl(text, maxW, font) {
+          ctx.save();
+          ctx.font = font;
+          const clean = String(text || '').replace(/\s+/g, ' ').trim();
+          if (!clean) { ctx.restore(); return ['—']; }
+          const words = clean.split(' ');
+          const lines = [];
+          let cur = '';
+          for (let i = 0; i < words.length; i++) {
+            const next = cur ? cur + ' ' + words[i] : words[i];
+            if (ctx.measureText(next).width > maxW && cur) {
+              lines.push(cur);
+              cur = words[i];
+            } else {
+              cur = next;
+            }
+          }
+          if (cur) lines.push(cur);
+          ctx.restore();
+          return lines;
+        }
+
+        const valFont = "800 24px 'Cairo', 'Tajawal', sans-serif";
+        const passLines = payload.passengers ? wrapRtl(payload.passengers, INNER_W - 44, valFont) : [];
+        const addonsText = payload.addons.length ? payload.addons.join('  ✦  ') : '';
+        const addonsLines = addonsText ? wrapRtl(addonsText, INNER_W - 44, valFont) : [];
+        const notesLines = payload.notes ? wrapRtl(payload.notes, INNER_W - 44, valFont) : [];
+        const ticketsText = payload.ticketFileNames && payload.ticketFileNames.length
+          ? `${payload.ticketFileNames.length} ملف مرفق (${payload.ticketFileNames.join('، ')})`
+          : 'لا توجد ملفات تذاكر مرفقة';
+        const ticketLines = wrapRtl(ticketsText, INNER_W - 44, "700 21px 'Cairo', 'Tajawal', sans-serif");
+
+        // Pre-calculate exact dynamic height so every section has clean breathing space
+        let calcH = 210; // Header
+        calcH += 116; // Customer + Vehicle row
+        if (passLines.length) calcH += 56 + passLines.length * 34 + 18;
+        calcH += 116; // Pax + Luggage row
+        calcH += 52 + payload.legs.length * 128 + 14; // Trips section
+        calcH += 116; // Visa + Ticket count row
+        if (payload.ticketFileNames && payload.ticketFileNames.length) {
+          calcH += 52 + ticketLines.length * 30 + 18;
+        }
+        if (addonsLines.length) calcH += 56 + addonsLines.length * 34 + 18;
+        if (notesLines.length) calcH += 56 + notesLines.length * 34 + 18;
+        calcH += 108; // Footer
+
+        const H = Math.max(940, calcH);
+        cv.width = W;
+        cv.height = H;
+
+        // 1) Deep Royal Emerald Gradient Background
+        const bg = ctx.createLinearGradient(0, 0, W, H);
+        bg.addColorStop(0, '#094435');
+        bg.addColorStop(0.5, '#04221a');
+        bg.addColorStop(1, '#02120e');
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+
+        // Outer Satin Gold Frame
+        rRect(24, 24, W - 48, H - 48, 28);
+        ctx.strokeStyle = '#d4af37';
+        ctx.lineWidth = 4;
+        ctx.stroke();
+
+        // 2) Top Brand Banner
+        rRect(30, 30, W - 60, 146, 22);
+        const headBg = ctx.createLinearGradient(30, 30, W - 30, 176);
+        headBg.addColorStop(0, 'rgba(13, 84, 65, 0.72)');
+        headBg.addColorStop(1, 'rgba(5, 34, 26, 0.92)');
+        ctx.fillStyle = headBg;
+        ctx.fill();
+
+        // Gold Brand Medallion (Top Right)
+        const medG = ctx.createLinearGradient(W - 144, 62, W - 62, 144);
+        medG.addColorStop(0, '#fef08a');
+        medG.addColorStop(1, '#c89b32');
+        ctx.fillStyle = medG;
+        ctx.beginPath(); ctx.arc(W - 102, 103, 44, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#031a14';
+        ctx.font = "900 46px 'Cairo', 'Tajawal', sans-serif";
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('م', W - 102, 106);
+
+        // Brand Name & Subtitle
+        ctx.direction = 'rtl';
+        ctx.textAlign = 'right';
+        ctx.fillStyle = '#fef08a';
+        ctx.font = "900 40px 'Cairo', 'Tajawal', sans-serif";
+        ctx.fillText('المالكي للتوصيل الراقي', W - 166, 84);
+        ctx.fillStyle = '#a7f3d0';
+        ctx.font = "700 22px 'Cairo', 'Tajawal', sans-serif";
+        ctx.fillText('بطاقة طلب حجز مسبق • خصم 10% مفعّل ✓', W - 166, 126);
+
+        // Reference Code Box (Top Left)
+        rRect(58, 60, 256, 86, 18);
+        ctx.fillStyle = '#031611';
+        ctx.fill();
+        ctx.strokeStyle = '#f0cf78';
+        ctx.lineWidth = 2.5;
+        ctx.stroke();
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#a7f3d0';
+        ctx.font = "700 17px 'Cairo', 'Tajawal', sans-serif";
+        ctx.fillText('رقم الطلب المرجعي', 186, 85);
+        ctx.fillStyle = '#fef08a';
+        ctx.font = "900 30px 'Cairo', 'Tajawal', sans-serif";
+        ctx.fillText(payload.refCode, 186, 122);
+
+        let curY = 204;
+
+        function drawFieldCard(x, y, w, h, label, value, color) {
+          rRect(x, y, w, h, 18);
+          ctx.fillStyle = 'rgba(4, 24, 18, 0.88)';
+          ctx.fill();
+          ctx.strokeStyle = 'rgba(240, 207, 120, 0.34)';
+          ctx.lineWidth = 1.8;
+          ctx.stroke();
+
+          ctx.direction = 'rtl';
+          ctx.textAlign = 'right';
+          ctx.fillStyle = '#9dd6c2';
+          ctx.font = "700 19px 'Cairo', 'Tajawal', sans-serif";
+          ctx.fillText(label, x + w - 22, y + 32);
+
+          ctx.fillStyle = color || '#ffffff';
+          ctx.font = "800 25px 'Cairo', 'Tajawal', sans-serif";
+          ctx.fillText(value, x + w - 22, y + 70, w - 44);
+        }
+
+        function drawMultiLineCard(y, label, lines, color, fontOverride, lineStep) {
+          const step = lineStep || 34;
+          const h = 54 + lines.length * step;
+          rRect(PAD, y, INNER_W, h, 18);
+          ctx.fillStyle = 'rgba(4, 24, 18, 0.88)';
+          ctx.fill();
+          ctx.strokeStyle = 'rgba(240, 207, 120, 0.34)';
+          ctx.lineWidth = 1.8;
+          ctx.stroke();
+
+          ctx.direction = 'rtl';
+          ctx.textAlign = 'right';
+          ctx.fillStyle = '#9dd6c2';
+          ctx.font = "700 19px 'Cairo', 'Tajawal', sans-serif";
+          ctx.fillText(label, PAD + INNER_W - 22, y + 30);
+
+          ctx.fillStyle = color || '#ffffff';
+          ctx.font = fontOverride || valFont;
+          lines.forEach((ln, idx) => {
+            ctx.fillText(ln, PAD + INNER_W - 22, y + 66 + idx * step, INNER_W - 44);
+          });
+          return h;
+        }
+
+        const halfW = (INNER_W - 18) / 2;
+        const custLabelVal = payload.name + (payload.phone ? `  •  ${payload.phone}` : '');
+        drawFieldCard(PAD + halfW + 18, curY, halfW, 98, '👤 صاحب الحجز', custLabelVal, '#ffffff');
+        drawFieldCard(PAD, curY, halfW, 98, '🚘 السيارة المختارة', payload.vehicle.name, '#fef08a');
+        curY += 116;
+
+        if (passLines.length) {
+          curY += drawMultiLineCard(curY, '🧾 أسماء المسافرين / المرافقين', passLines, '#e0f2fe') + 18;
+        }
+
+        drawFieldCard(PAD + INNER_W - 320, curY, 320, 98, '👥 عدد الأفراد', `${payload.counts.pax} أفراد`, '#5eead4');
+        drawFieldCard(
+          PAD, curY, INNER_W - 338, 98,
+          '🧳 عدد الشنط وأحجامها',
+          `${payload.counts.bagL} كبيرة (20-30كجم)  •  ${payload.counts.bagM} متوسطة (12-20كجم)  •  ${payload.counts.bagS} صغيرة`,
+          '#ffffff'
+        );
+        curY += 116;
+
+        // Trips Heading
+        ctx.direction = 'rtl';
+        ctx.textAlign = 'right';
+        ctx.fillStyle = '#f0cf78';
+        ctx.font = "900 26px 'Cairo', 'Tajawal', sans-serif";
+        ctx.fillText(
+          payload.tripMode === 'multi' ? `🗺️ جدول المشاوير (${payload.legs.length} مشاوير):` : '📍 تفاصيل المشوار والموعد:',
+          PAD + INNER_W, curY + 18
+        );
+        curY += 46;
+
+        payload.legs.forEach((leg, i) => {
+          rRect(PAD, curY, INNER_W, 112, 18);
+          ctx.fillStyle = 'rgba(13, 74, 58, 0.45)';
+          ctx.fill();
+          ctx.strokeStyle = 'rgba(56, 242, 216, 0.48)';
+          ctx.lineWidth = 2;
+          ctx.stroke();
+
+          ctx.direction = 'rtl';
+          ctx.textAlign = 'right';
+          ctx.fillStyle = '#ffffff';
+          ctx.font = "800 25px 'Cairo', 'Tajawal', sans-serif";
+          ctx.fillText(
+            `${payload.tripMode === 'multi' ? `(${i + 1}) ` : ''}من: ${leg.from}   ⬅   إلى: ${leg.to}`,
+            PAD + INNER_W - 24, curY + 38, INNER_W - 48
+          );
+          ctx.fillStyle = '#fef08a';
+          ctx.font = "800 22px 'Cairo', 'Tajawal', sans-serif";
+          ctx.fillText(
+            `📅 ${leg.dayName} (${leg.date})      •      ⏰ الساعة: ${leg.timeAr}`,
+            PAD + INNER_W - 24, curY + 80, INNER_W - 48
+          );
+          curY += 128;
+        });
+
+        curY += 6;
+        // Visa (Required) + Booking Type Row
+        drawFieldCard(PAD + halfW + 18, curY, halfW, 98, '🛂 نوع التأشيرة', payload.visa || 'غير محدد', '#fef08a');
+        drawFieldCard(
+          PAD, curY, halfW, 98,
+          '🛣️ نوع الحجز',
+          payload.tripMode === 'multi' ? `عدة مشاوير (${payload.legs.length})` : 'مشوار واحد مباشر',
+          '#ffffff'
+        );
+        curY += 116;
+
+        if (payload.ticketFileNames && payload.ticketFileNames.length) {
+          curY += drawMultiLineCard(
+            curY, '🎫 مرفقات التذاكر (PDF / صور)', ticketLines, '#fef9c3',
+            "700 21px 'Cairo', 'Tajawal', sans-serif", 30
+          ) + 18;
+        }
+        if (addonsLines.length) {
+          curY += drawMultiLineCard(curY, '⭐ خدمات راحة إضافية', addonsLines, '#a7f3d0') + 18;
+        }
+        if (notesLines.length) {
+          curY += drawMultiLineCard(curY, '📝 ملاحظات إضافية', notesLines, '#fef9c3') + 18;
+        }
+
+        // Crisp Brand Footer with Active WhatsApp Number
+        ctx.fillStyle = 'rgba(240, 207, 120, 0.65)';
+        ctx.fillRect(PAD, H - 86, INNER_W, 2);
+        ctx.textAlign = 'center';
+        ctx.direction = 'rtl';
+        ctx.fillStyle = '#a7f3d0';
+        ctx.font = "800 22px 'Cairo', 'Tajawal', sans-serif";
+        ctx.fillText(`المالكي للتوصيل الراقي  ✦  واتساب مباشر 24/7: +${WHATSAPP_NUMBER}`, W / 2, H - 52);
+      }
+
+      // Pure Client-Side Binary PDF 1.4 Generator (100% Crisp Arabic Rendering — Zero External Libs)
+      function canvasToPdfBlob(sourceCanvas) {
+        const dataUrl = sourceCanvas.toDataURL('image/jpeg', 0.96);
+        const base64 = dataUrl.split(',')[1];
+        const binStr = atob(base64);
+        const imgBytes = new Uint8Array(binStr.length);
+        for (let i = 0; i < binStr.length; i++) imgBytes[i] = binStr.charCodeAt(i);
+
+        const imgW = sourceCanvas.width;
+        const imgH = sourceCanvas.height;
+        const pageW = 595.28;
+        const pageH = Number(((imgH / imgW) * pageW).toFixed(2));
+
+        const enc = new TextEncoder();
+        const chunks = [];
+        let byteOffset = 0;
+        const offsets = [0];
+
+        function pushBytes(u8) {
+          chunks.push(u8);
+          byteOffset += u8.length;
+        }
+        function pushStr(str) {
+          pushBytes(enc.encode(str));
+        }
+
+        pushBytes(new Uint8Array([0x25, 0x50, 0x44, 0x46, 0x2d, 0x31, 0x2e, 0x34, 0x0a, 0x25, 0xe2, 0xe3, 0xcf, 0xd3, 0x0a]));
+
+        offsets.push(byteOffset);
+        pushStr('1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n');
+
+        offsets.push(byteOffset);
+        pushStr('2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n');
+
+        offsets.push(byteOffset);
+        pushStr(`3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${pageW} ${pageH}] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>\nendobj\n`);
+
+        offsets.push(byteOffset);
+        pushStr(`4 0 obj\n<< /Type /XObject /Subtype /Image /Width ${imgW} /Height ${imgH} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${imgBytes.length} >>\nstream\n`);
+        pushBytes(imgBytes);
+        pushStr('\nendstream\nendobj\n');
+
+        const contentStream = `q\n${pageW} 0 0 ${pageH} 0 0 cm\n/Im0 Do\nQ\n`;
+        offsets.push(byteOffset);
+        pushStr(`5 0 obj\n<< /Length ${contentStream.length} >>\nstream\n${contentStream}endstream\nendobj\n`);
+
+        const xrefStart = byteOffset;
+        pushStr('xref\n0 6\n0000000000 65535 f \n');
+        for (let i = 1; i <= 5; i++) {
+          pushStr(String(offsets[i]).padStart(10, '0') + ' 00000 n \n');
+        }
+        pushStr(`trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n${xrefStart}\n%%EOF`);
+
+        return new Blob(chunks, { type: 'application/pdf' });
+      }
+
+      const formEl = document.getElementById('almalkiForm');
+      const errBox = document.getElementById('formErrorBox');
+      const confirmModal = document.getElementById('confirmModal');
+
+      formEl.addEventListener('submit', (e) => {
+        e.preventDefault();
+        errBox.classList.add('hidden');
+        document.querySelectorAll('.input-error').forEach((el) => el.classList.remove('input-error'));
+
+        const errors = [];
+        let firstBadEl = null;
+
+        tripLegs.forEach((leg, i) => {
+          const tag = tripMode === 'multi' ? `في المشوار (${i + 1})` : '';
+          const fromEl = document.querySelector(`.leg-from[data-idx="${i}"]`);
+          const toEl = document.querySelector(`.leg-to[data-idx="${i}"]`);
+          const dateEl = document.querySelector(`.leg-date[data-idx="${i}"]`);
+          const timeEl = document.querySelector(`.leg-time[data-idx="${i}"]`);
+
+          if (!leg.from.trim()) {
+            errors.push(`يرجى كتابة نقطة الانطلاق ${tag}.`);
+            if (fromEl) { fromEl.classList.add('input-error'); if (!firstBadEl) firstBadEl = fromEl; }
+          }
+          if (!leg.to.trim()) {
+            errors.push(`يرجى كتابة نقطة الوصول ${tag}.`);
+            if (toEl) { toEl.classList.add('input-error'); if (!firstBadEl) firstBadEl = toEl; }
+          }
+          if (!leg.date) {
+            errors.push(`يرجى تحديد تاريخ الرحلة ${tag}.`);
+            if (dateEl) { dateEl.classList.add('input-error'); if (!firstBadEl) firstBadEl = dateEl; }
+          }
+          if (!leg.time) {
+            errors.push(`يرجى تحديد ساعة التحرك ${tag}.`);
+            if (timeEl) { timeEl.classList.add('input-error'); if (!firstBadEl) firstBadEl = timeEl; }
+          }
+        });
+
+        const nameEl = document.getElementById('custName');
+        if (!nameEl.value.trim()) {
+          errors.push('يرجى كتابة اسم صاحب الحجز.');
+          nameEl.classList.add('input-error');
+          if (!firstBadEl) firstBadEl = nameEl;
+        }
+
+        const visaEl = document.getElementById('visaType');
+        if (!visaEl.value) {
+          errors.push('يرجى اختيار نوع التأشيرة (حقل إجباري).');
+          visaEl.classList.add('input-error');
+          if (!firstBadEl) firstBadEl = visaEl;
+        }
+
+        if (errors.length) {
+          errBox.innerHTML = '⚠️ يرجى إكمال الخانات المطلوبة التالية قبل الإرسال:<br>• ' + errors.join('<br>• ');
+          errBox.classList.remove('hidden');
+          if (firstBadEl) {
+            firstBadEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            firstBadEl.focus();
+          } else {
+            errBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+          return;
+        }
+
+        lastBookingPayload = buildBookingPayload();
+        drawBookingVoucher(lastBookingPayload);
+        const waDirectUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lastBookingPayload.whatsappText)}`;
+        document.getElementById('sendWhatsAppLink').href = waDirectUrl;
+
+        confirmModal.classList.remove('hidden');
+        confirmModal.classList.add('flex');
+
+        // Open direct WhatsApp chat to the owner's number immediately (NO groups)
+        try {
+          window.open(waDirectUrl, '_blank', 'noopener');
+        } catch (err) {}
+        showToast('تم فتح محادثة واتساب المباشرة برقمنا وتجهيز ملف PDF وبطاقة PNG ✓');
+      });
+
+      function closeConfirm() {
+        confirmModal.classList.add('hidden');
+        confirmModal.classList.remove('flex');
+      }
+      document.getElementById('closeModalBtn').addEventListener('click', closeConfirm);
+      confirmModal.addEventListener('click', (e) => { if (e.target === confirmModal) closeConfirm(); });
+
+      // Generate & Share / Download Real Arabic Booking PDF File
+      document.getElementById('sharePdfBtn').addEventListener('click', async () => {
+        if (!lastBookingPayload) return;
+        try {
+          const cv = document.getElementById('voucherCanvas');
+          const pdfBlob = canvasToPdfBlob(cv);
+          const filename = `almalki_booking_${lastBookingPayload.refCode}.pdf`;
+          const pdfFile = new File([pdfBlob], filename, { type: 'application/pdf' });
+          const allShareFiles = [pdfFile, ...(lastBookingPayload.ticketFiles || [])];
+
+          if (navigator.canShare) {
+            if (allShareFiles.length > 1 && navigator.canShare({ files: allShareFiles })) {
+              try {
+                await navigator.share({ files: allShareFiles, title: 'ملف حجز المالكي (PDF) والتذاكر', text: lastBookingPayload.whatsappText });
+                showToast('تم تجهيز ملف الحجز PDF والتذاكر للإرسال في محادثة واتساب ✓');
+                return;
+              } catch (err) {}
+            }
+            if (navigator.canShare({ files: [pdfFile] })) {
+              try {
+                await navigator.share({ files: [pdfFile], title: 'ملف حجز المالكي (PDF)', text: lastBookingPayload.whatsappText });
+                showToast('تم تجهيز ملف الحجز PDF للإرسال في محادثة واتساب ✓');
+                return;
+              } catch (err) {}
+            }
+          }
+
+          const url = URL.createObjectURL(pdfBlob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(url), 4000);
+          showToast('تم تحميل ملف الحجز (PDF) بنجاح — أرفقه مباشرة في محادثة واتساب ✓');
+        } catch (err) {
+          showToast('حدث خطأ أثناء إنشاء PDF — يمكنك استخدام بطاقة PNG أو إرسال واتساب المباشر.');
+        }
+      });
+
+      // Download / Share Ultra-Clear High-Resolution PNG Card
+      document.getElementById('downloadPngBtn').addEventListener('click', () => {
+        if (!lastBookingPayload) return;
+        const cv = document.getElementById('voucherCanvas');
+        const filename = `almalki_booking_${lastBookingPayload.refCode}.png`;
+        cv.toBlob(async (blob) => {
+          if (!blob) return;
+          const pngFile = new File([blob], filename, { type: 'image/png' });
+          if (navigator.canShare && navigator.canShare({ files: [pngFile] })) {
+            try {
+              await navigator.share({ files: [pngFile], title: 'بطاقة حجز المالكي', text: lastBookingPayload.whatsappText });
+              showToast('تم تجهيز بطاقة الحجز (PNG) للإرسال في محادثة واتساب ✓');
+              return;
+            } catch (err) {}
+          }
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(url), 4000);
+          showToast('تم تحميل بطاقة الحجز عالية الدقة (PNG) بنجاح ✓');
+        }, 'image/png');
+      });
+
+      document.getElementById('copySummaryBtn').addEventListener('click', () => {
+        if (!lastBookingPayload) return;
+        const ok = copyTextSafe(lastBookingPayload.whatsappText);
+        showToast(ok ? 'تم نسخ ملخص الحجز ✓' : 'استخدم زر الإرسال المباشر لواتساب.');
+      });
+
+      // ============================================================
+      // 7. WINDOW ONLOAD BOOT
+      // ============================================================
+      window.onload = function () {
+        // Sync all direct WhatsApp links on page if custom ?wa= parameter is used
+        document.querySelectorAll('a[href^="https://wa.me/"]').forEach((a) => {
+          if (a.id !== 'sendWhatsAppLink') a.href = `https://wa.me/${WHATSAPP_NUMBER}`;
+        });
+        const restored = restoreDraft();
+        if (!restored || !tripLegs.length) {
+          tripLegs = [createDefaultLeg()];
+        }
+        renderAddonChips();
+        setTripMode(tripMode, true);
+        updateCapacityUI();
+        selectShowroomVehicle('sedan', 0);
+      };
+    })();
+  </script>
+</body>
+</html>
